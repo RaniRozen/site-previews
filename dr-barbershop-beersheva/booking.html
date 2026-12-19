@@ -218,6 +218,24 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
 .owner ul{margin:0;padding:0 18px 0 0}
 .owner li{margin:0 0 6px}
 .back{display:inline-flex;align-items:center;min-height:48px;font-weight:800;text-decoration:none;color:var(--bord)}
+.acct{background:var(--paper);border:2px solid var(--ink);padding:18px;margin:0 0 18px}
+.acct h3{margin:0 0 4px;font-size:20px;font-weight:900}
+.acct p{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.acct .opts .opt{flex:1 1 140px}
+.acct .who{display:none;font-weight:800;color:#2f6b3a}
+.acct.in .who{display:block}
+.acct.in .opts{display:none}
+.mine{display:none;border:2px solid var(--ink);margin-top:18px;background:var(--paper)}
+.mine.show{display:block}
+.mine h3{margin:0;padding:14px 18px;background:var(--ink);color:var(--paper);font-size:20px;font-weight:900}
+.mine .appt{padding:16px 18px;border-bottom:1px solid var(--line);font-weight:800;font-size:18px}
+.mine .appt small{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.mine .tg{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;padding:8px 18px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:16px;color:var(--ink);text-align:right;cursor:pointer}
+.mine .tg:after{content:"כבוי";flex:none;font-size:13px;font-weight:800;padding:4px 10px;border:2px solid var(--ink)}
+.mine .tg[aria-pressed="true"]:after{content:"פעיל";background:#2f6b3a;border-color:#2f6b3a;color:var(--paper)}
+.mine .row{display:flex;gap:8px;padding:14px 18px;flex-wrap:wrap}
+.mine .row .btn{flex:1 1 140px}
+.mine .note{padding:0 18px 14px;font-size:14px;color:var(--muted);margin:0}
 @media (min-width:900px){.bk .wrap{max-width:860px}}
 </style>
 </head>
@@ -273,6 +291,15 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
 
     <section class="step" aria-labelledby="s4">
       <h2 id="s4"><span class="num">04</span>פרטים</h2>
+      <div class="acct" id="acct">
+        <h3>אזור אישי (לא חובה)</h3>
+        <p>מתחברים פעם אחת, והתורים, התזכורות וההודעות על שינויים מגיעים אליכם.</p>
+        <div class="opts">
+          <button type="button" class="opt" data-in="חשבון Google">כניסה עם Google</button>
+          <button type="button" class="opt" data-in="קוד ב-SMS">כניסה עם קוד לטלפון</button>
+        </div>
+        <p class="who" id="who"></p>
+      </div>
       <label class="field">שם<input id="nm" type="text" autocomplete="name" maxlength="40"></label>
       <label class="field">טלפון<input id="ph" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="05X-XXX-XXXX"></label>
       <div class="sum" aria-live="polite">
@@ -287,6 +314,20 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
         <h3>זה נראה ככה</h3>
         <p id="doneTxt"></p>
         <p>בסקיצה הזו שום פרט לא נשלח ולא נשמר. בגרסה החיה התור יגיע לדוד בהודעה, והלקוח יקבל אישור.</p>
+        <p id="doneHint">מי שמתחבר לאזור האישי מקבל גם תזכורות והודעות על שינויים.</p>
+            </div>
+      <div class="mine" id="mine" aria-live="polite">
+        <h3>התורים שלי</h3>
+        <div class="appt" id="mAppt"></div>
+        <button type="button" class="tg" aria-pressed="true">תזכורת יום לפני התור</button>
+        <button type="button" class="tg" aria-pressed="true">תזכורת שעתיים לפני</button>
+        <button type="button" class="tg" aria-pressed="true">הודעה אם התור בוטל או הוזז</button>
+        <button type="button" class="tg" aria-pressed="false">הודעה כשמתפנה תור מוקדם יותר</button>
+        <div class="row">
+          <button type="button" class="btn alt" id="mMove">שינוי מועד</button>
+          <button type="button" class="btn alt" id="mCancel">ביטול התור</button>
+        </div>
+        <p class="note" id="mNote">בסקיצה הזו האזור האישי מדגים בלבד. שום פרט לא נשמר.</p>
       </div>
     </section>
 
@@ -296,6 +337,7 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
         <li>כל תור חדש נשלח אליך מיד בהודעה למייל או לוואטסאפ.</li>
         <li>יש לך דף ניהול נפרד עם סיסמה, ושם רואים את כל התורים של היום והשבוע. לקוחות לא רואים תורים של אחרים.</li>
         <li>שעה שכבר נתפסה נעלמת מהרשימה, כך שאין תורים כפולים.</li>
+        <li>לקוחות יכולים להתחבר לאזור אישי ולקבל תזכורות לפני התור והודעה אם התור בוטל או הוזז.</li>
         <li>כבר עובד עם <a href="https://eztor.io/davidr" target="_blank" rel="noopener">EasyTor</a>? אפשר להשאיר את הכפתור מחובר אליו במקום.</li>
       </ul>
     </aside>
@@ -380,9 +422,17 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
   });
   slots.addEventListener("click",function(e){var b=e.target.closest(".opt");if(!b||b.disabled)return;pick(slots,b);sel.time=b.getAttribute("data-t");upd();});
   $("nm").addEventListener("input",upd);$("ph").addEventListener("input",upd);
+  var signed=null,acct=$("acct");
+  acct.addEventListener("click",function(e){var b=e.target.closest(".opt");if(!b)return;signed=b.getAttribute("data-in");acct.className="acct in";$("who").textContent="מחוברים בדמו דרך "+signed+". בגרסה החיה זו כניסה אמיתית.";});
+  var mine=$("mine");
+  mine.addEventListener("click",function(e){var t=e.target.closest(".tg");if(t){t.setAttribute("aria-pressed",t.getAttribute("aria-pressed")==="true"?"false":"true");}});
+  $("mCancel").addEventListener("click",function(){$("mAppt").innerHTML="";$("mAppt").appendChild(document.createTextNode("התור בוטל"));var sm=document.createElement("small");sm.textContent="בגרסה החיה דוד מקבל על זה הודעה, והשעה חוזרת להיות פנויה.";$("mAppt").appendChild(sm);});
+  $("mMove").addEventListener("click",function(){document.getElementById("s2").scrollIntoView({behavior:"smooth"});});
   $("go").addEventListener("click",function(){
     $("doneTxt").textContent=$("nm").value.trim()+", "+sel.svc+" · "+sel.dayLabel+" בשעה "+sel.time+".";
     $("done").className="done show";
+    if(signed){$("mAppt").innerHTML="";$("mAppt").appendChild(document.createTextNode(sel.svc+" · "+sel.dayLabel+" · "+sel.time));var sm=document.createElement("small");sm.textContent="אליהו הנביא 21, באר שבע";$("mAppt").appendChild(sm);mine.className="mine show";}
+    else{mine.className="mine";}
     $("done").scrollIntoView({behavior:"smooth",block:"nearest"});
   });
 })();
