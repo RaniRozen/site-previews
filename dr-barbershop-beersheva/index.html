@@ -2,20 +2,29 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>דוד רוקח | ספר גברים · באר שבע</title>
-<meta name="description" content="דוד רוקח מספרת גברים – DR barbershop. אליהו הנביא 21, באר שבע. קביעת תור באפליקציה.">
+<meta name="description" content="דוד רוקח מספרת גברים – DR barbershop. אליהו הנביא 21, באר שבע. קביעת תור באתר.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="דוד רוקח | ספר גברים · באר שבע">
+<meta property="og:description" content="דוד רוקח מספרת גברים – DR barbershop. אליהו הנביא 21, באר שבע. קביעת תור באתר.">
+<meta property="og:url" content="https://dr-barbershop-beersheva.pages.dev/">
+<meta property="og:image" content="https://dr-barbershop-beersheva.pages.dev/img/curls.jpg">
+<meta property="og:image:width" content="516">
+<meta property="og:image:height" content="640">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
   --ivory:#f4f0e8;
   --paper:#fbf9f4;
   --ink:#1b1a18;
-  --char:#232220;
+  --char:#1f1e1c;
+  --char2:#2b2a27;
   --muted:#59544c;
   --line:#d9d1c3;
   --bord:#6e2423;
@@ -23,112 +32,156 @@
   --sand:#c9bda8;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Heebo",Arial,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 a[href^="tel:"]{white-space:nowrap}
-a:focus-visible{outline:3px solid var(--bord);outline-offset:3px}
-.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--bord);outline-offset:3px}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 .demo{background:var(--char);color:#ece6da;font-size:13px;line-height:1.5;text-align:center;padding:8px 14px}
 
 .top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:var(--ivory);border-bottom:2px solid var(--ink)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px}
-.mono{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:2px solid var(--ink);font-weight:900;font-size:17px;letter-spacing:.04em;direction:ltr}
+.mono{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;background:var(--ink);color:var(--ivory);font-weight:900;font-size:16px;letter-spacing:.04em;direction:ltr}
 .mark b{display:block;font-weight:800;font-size:16px;line-height:1.2}
 .mark small{display:block;font-size:12px;color:var(--muted);font-weight:400;line-height:1.4}
-.nav{display:none;gap:26px;font-size:15px}
+.nav{display:none;gap:28px;font-size:15px;font-weight:500}
 .nav a{text-decoration:none;padding:12px 0;border-bottom:2px solid transparent}
 .nav a:hover{border-color:var(--bord)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);transition:background .15s,border-color .15s,color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);transition:background .15s,border-color .15s,color .15s;cursor:pointer;font-family:inherit}
 .btn:hover{background:var(--bord);border-color:var(--bord)}
 .btn.alt{background:transparent;color:var(--ink)}
 .btn.alt:hover{background:var(--ink);color:var(--paper)}
 .btn.red{background:var(--bord);border-color:var(--bord);color:var(--paper)}
 .btn.red:hover{background:var(--bord-dk);border-color:var(--bord-dk)}
-.top .btn{display:none}
+.btn.light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.btn.light:hover{background:transparent;color:var(--ivory)}
+.top .acct-link{display:none}
+.top .btn.red{min-height:44px;padding:0 16px;font-size:15px}
 
-.pole{display:block;width:100%;height:14px}
+.pole{display:block;width:100%;height:12px}
 
-.hero{padding:34px 0 50px}
-.hero .wrap{display:grid;gap:34px}
-.kicker{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14px;font-weight:800;letter-spacing:.06em;color:var(--bord);margin:0 0 10px}
-.kicker span+span:before{content:"/";margin-left:14px;color:var(--sand)}
-h1{margin:0;font-weight:900;font-size:clamp(64px,21vw,168px);line-height:.86;letter-spacing:-.035em}
+/* hero */
+.hero{position:relative;background:var(--char);color:var(--ivory)}
+.hero-photo{position:relative;margin:0;height:600px;height:min(74vh,600px);height:min(74svh,600px);min-height:420px;overflow:hidden;background:#111}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-photo figcaption{position:absolute;top:12px;left:12px;background:var(--ivory);color:var(--ink);font-size:12px;font-weight:500;padding:4px 10px;line-height:1.5}
+.hero-photo figcaption a{font-weight:800;text-decoration:none}
+.trip{display:none}
+.plate{position:relative;margin:-92px 14px 0;background:var(--ivory);color:var(--ink);border:2px solid var(--ink);padding:22px 20px 22px}
+.plate:after{content:"";position:absolute;top:10px;right:-12px;bottom:-12px;left:10px;background:var(--bord);z-index:-1}
+.hero-text{position:relative;z-index:1;padding-bottom:44px}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--bord);margin:0 0 6px}
+.kicker span+span:before{content:"";display:inline-block;width:6px;height:6px;background:var(--ink);margin-left:12px;vertical-align:middle;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+h1{margin:0;font-weight:900;font-size:clamp(66px,22vw,176px);line-height:.84;letter-spacing:-.04em}
 h1 .l2{display:block;color:var(--bord)}
-.sub{margin:18px 0 0;font-size:19px;max-width:30ch}
-.sub strong{font-weight:800}
-.facts{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:26px 0 24px}
-.facts div{padding:12px 0}
-.facts div+div{border-right:1px solid var(--line);padding-right:16px}
-.facts b{display:block;font-size:30px;font-weight:900;line-height:1.1}
-.facts span{font-size:14px;color:var(--muted)}
+.sub{margin:16px 0 0;font-size:19px;line-height:1.5}
+.sub strong{font-weight:900}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:20px 0 18px}
+.facts div{padding:10px 0 8px}
+.facts div+div{border-right:1px solid var(--line);padding-right:12px}
+.facts b{display:block;font-size:28px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}
+.facts span{display:block;font-size:13px;line-height:1.35;color:var(--muted)}
 .ctas{display:flex;flex-wrap:wrap;gap:10px}
 .ctas .btn{flex:1 1 150px}
 
-.portrait{position:relative;margin:0 14px 0 0;max-width:420px;justify-self:center;width:calc(100% - 14px)}
-.portrait:before{content:"";position:absolute;top:18px;bottom:30px;right:-14px;left:18px;background:var(--bord)}
-.portrait a{position:relative;display:block}
-.portrait img{width:100%;border:2px solid var(--ink);background:var(--char)}
-.portrait figcaption{position:relative;display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-top:22px;color:var(--muted)}
-.portrait figcaption a{color:var(--ink);font-weight:800}
-
-.strip{background:var(--char);color:#efe9dd;overflow:hidden}
-.strip ul{list-style:none;margin:0;padding:14px 20px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-weight:800;font-size:15px;letter-spacing:.08em}
+/* marquee strip */
+.strip{background:var(--bord);color:var(--ivory);overflow:hidden;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.strip ul{list-style:none;margin:0;padding:12px 20px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;font-weight:900;font-size:15px;letter-spacing:.1em}
 .strip li{white-space:nowrap}
-.strip li+li:before{content:"";display:inline-block;width:7px;height:7px;background:var(--bord);margin-left:22px;vertical-align:middle;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+.strip li+li:before{content:"";display:inline-block;width:6px;height:6px;background:var(--ivory);margin-left:18px;vertical-align:middle;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
 
-section{scroll-margin-top:76px}
+section{scroll-margin-top:74px}
 .sec{padding:64px 0}
-.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;margin-bottom:26px}
-.num{display:block;font-size:13px;font-weight:800;color:var(--bord);letter-spacing:.12em;margin-bottom:4px}
-h2{margin:0;font-weight:900;font-size:clamp(40px,11vw,76px);line-height:.95;letter-spacing:-.03em}
-.head p{margin:0;font-size:15px;color:var(--muted);max-width:40ch}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;margin-bottom:24px}
+.num{display:block;font-size:13px;font-weight:800;color:var(--bord);letter-spacing:.14em;margin-bottom:4px}
+h2{margin:0;font-weight:900;font-size:clamp(42px,12vw,84px);line-height:.92;letter-spacing:-.035em}
+.head>p,.head>div>p{margin:0;font-size:15px;color:var(--muted);max-width:42ch}
 
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
-.grid>a{position:relative;display:block;overflow:hidden;background:var(--char);aspect-ratio:4/5}
+/* instagram-style profile + grid */
+.prof{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;padding:18px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:16px}
+.prof .av{grid-row:span 2;width:64px;height:64px;border:2px solid var(--ink);overflow:hidden;background:var(--char)}
+.prof .av img{width:100%;height:100%;object-fit:cover}
+.prof .h{font-weight:800;font-size:18px;direction:ltr;text-align:right;unicode-bidi:isolate}
+.prof .h a{text-decoration:none}
+.prof .s{font-size:14px;color:var(--muted);line-height:1.45}
+.prof .s b{color:var(--ink)}
+.hl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.hl a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--ink);font-weight:800;font-size:14px;text-decoration:none;direction:ltr;background:var(--paper)}
+.hl a:hover{background:var(--ink);color:var(--paper)}
+.hl span{font-weight:400;color:var(--muted);font-size:12px;margin-left:8px;direction:rtl}
+.hl a:hover span{color:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.grid a{position:relative;display:block;overflow:hidden;background:var(--char);aspect-ratio:1/1}
 .grid img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
-.grid a:hover img{transform:scale(1.03)}
-.grid .tag{position:absolute;bottom:0;right:0;background:var(--ivory);color:var(--ink);font-size:12px;font-weight:800;padding:4px 10px;line-height:1.5}
-.grid .wide{grid-column:span 2;aspect-ratio:1/1}
-.more{grid-column:1/-1;display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:var(--bord);color:var(--paper);padding:24px 22px}
-.more p{margin:0;font-size:22px;font-weight:800;line-height:1.3}
-.more .btn.alt{color:var(--paper);border-color:var(--paper);align-self:flex-start}
-.more .btn.alt:hover{background:var(--paper);color:var(--bord)}
+.grid a:hover img{transform:scale(1.04)}
+.grid .tag{position:absolute;bottom:0;right:0;left:0;background:var(--ink);color:var(--ivory);font-size:12px;font-weight:800;padding:5px 8px;line-height:1.4;opacity:0;transition:opacity .2s}
+.grid a:hover .tag,.grid a:focus .tag{opacity:1}
+.grid a:focus-visible .tag{opacity:1}
 .credit{margin:14px 0 0;font-size:14px;color:var(--muted)}
 .credit a{color:var(--ink);font-weight:800}
 
+/* chair board */
 .board{background:var(--char);color:#f1ebdf}
 .board h2{color:#f6f1e7}
 .board .num{color:var(--sand)}
+.board .head p{color:#c9c0b0}
 .menu{list-style:none;margin:0;padding:0;border-top:2px solid #f1ebdf}
-.menu li{display:grid;grid-template-columns:40px 1fr;gap:4px 12px;padding:20px 0;border-bottom:1px solid #4a4741}
-.menu .n{font-weight:800;color:var(--sand);font-size:14px;padding-top:8px}
-.menu b{font-size:clamp(30px,8vw,52px);font-weight:900;line-height:1.05;letter-spacing:-.02em}
+.menu li{display:grid;grid-template-columns:44px 1fr;gap:2px 12px;padding:20px 0;border-bottom:1px solid #4a4741}
+.menu .n{font-weight:800;color:var(--sand);font-size:14px;padding-top:10px;font-variant-numeric:tabular-nums}
+.menu b{font-size:clamp(30px,8.4vw,56px);font-weight:900;line-height:1.05;letter-spacing:-.02em}
 .menu b[lang="en"]{text-align:right}
 .menu p{grid-column:2;margin:0;font-size:15px;color:#d3cbbc}
 .menu p a{color:#f6f1e7;font-weight:800}
 .board .note{margin:18px 0 0;font-size:14px;color:#c2b9a9}
 .board .note a{color:#f6f1e7}
 
-.quotes{display:grid;border-top:2px solid var(--ink)}
-blockquote{margin:0;padding:26px 0;border-bottom:1px solid var(--line)}
-blockquote p{margin:0;font-size:20px;line-height:1.55}
-blockquote.big p{font-size:clamp(26px,6.6vw,42px);line-height:1.28;font-weight:800;letter-spacing:-.01em}
-blockquote.big:before{content:"״";display:block;font-size:96px;line-height:.7;height:52px;color:var(--bord);font-weight:900}
-blockquote footer{margin-top:12px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
-blockquote footer b{color:var(--ink)}
-blockquote footer a{color:var(--bord);font-weight:800;display:inline-block;padding:10px 0}
-.rating{display:flex;align-items:baseline;gap:12px;margin:0}
-.rating b{font-size:56px;font-weight:900;line-height:1;color:var(--ink)}
-.rating span{font-size:15px;color:var(--muted)}
+/* booking band */
+.bookband{background:var(--ivory)}
+.ticket{position:relative;border:2px solid var(--ink);background:var(--paper)}
+.ticket .tt{background:var(--bord);color:var(--ivory);padding:26px 20px 24px}
+.ticket .tt h2{color:var(--ivory)}
+.ticket .tt .num{color:#e7cfcb}
+.ticket .tt p{margin:12px 0 0;font-size:18px;max-width:36ch;line-height:1.5}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:0 8px;padding:18px 20px;border-top:1px dashed var(--sand)}
+.steps li:first-child{border-top:0}
+.steps li:before{content:"0" counter(s);font-weight:900;font-size:28px;line-height:1;color:var(--bord);font-variant-numeric:tabular-nums}
+.steps b{display:block;font-size:19px;font-weight:900;line-height:1.3}
+.steps span{display:block;font-size:15px;color:var(--muted);line-height:1.5}
+.ticket .go{display:flex;flex-wrap:wrap;gap:10px;padding:18px 20px 22px;border-top:2px solid var(--ink)}
+.ticket .go .btn{flex:1 1 180px}
+.ticket .go small{flex:1 1 100%;font-size:13px;color:var(--muted)}
+.ticket .go small a{color:var(--ink);font-weight:800}
+.perf{position:absolute;top:-2px;bottom:-2px;width:0}
 
+/* reviews */
+.score{display:flex;align-items:center;gap:14px;margin:0}
+.score b{font-size:64px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.score .stars{display:flex;gap:3px}
+.score .stars i{width:14px;height:14px;background:var(--bord);-webkit-transform:rotate(45deg);transform:rotate(45deg);display:block;margin:2px}
+.score span{display:block;font-size:14px;color:var(--muted);line-height:1.4;margin-top:6px}
+.quotes{display:grid;gap:0;border-top:2px solid var(--ink)}
+blockquote{margin:0;padding:24px 0;border-bottom:1px solid var(--line)}
+blockquote p{margin:0;font-size:20px;line-height:1.55;font-weight:500}
+blockquote.big{background:var(--ink);color:var(--ivory);padding:28px 22px 22px;margin:22px 0 4px;border:0}
+blockquote.big p{color:var(--ivory);font-size:clamp(28px,7vw,46px);line-height:1.22;font-weight:900;letter-spacing:-.015em}
+blockquote.big:before{content:"״";display:block;font-size:100px;line-height:.66;height:50px;color:#c9837d;font-weight:900}
+blockquote footer{margin-top:10px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center}
+blockquote.big footer{color:#cfc6b6}
+blockquote footer b{color:var(--ink)}
+blockquote.big footer b{color:var(--ivory)}
+blockquote footer a{color:var(--bord);font-weight:800;display:inline-flex;align-items:center;min-height:44px}
+blockquote.big footer a{color:#efc9c4}
+
+/* visit */
 .visit{display:grid;gap:34px}
-.sign{background:var(--paper);border:2px solid var(--ink);padding:22px 20px 16px}
-.sign .state{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;margin:0 0 14px;min-height:24px}
+.sign{background:var(--paper);border:2px solid var(--ink);padding:20px 20px 14px}
+.sign .state{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;margin:0 0 12px;min-height:24px}
 .sign .dot{width:12px;height:12px;border-radius:50%;background:var(--muted);flex:none}
 .sign .state.open .dot{background:#2f6b3a}
 .sign .state.closed .dot{background:var(--bord)}
@@ -140,7 +193,7 @@ tr.today th,tr.today td{color:var(--bord)}
 tr.today th{font-weight:800}
 tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:var(--bord);color:var(--paper);padding:2px 7px;margin-right:8px;vertical-align:middle}
 .sign small{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
-.addr{font-size:clamp(34px,9vw,58px);font-weight:900;line-height:1;letter-spacing:-.02em;margin:0 0 6px}
+.addr{font-size:clamp(36px,10vw,64px);font-weight:900;line-height:1;letter-spacing:-.025em;margin:0 0 6px}
 .city{margin:0 0 22px;color:var(--muted);font-size:18px}
 .links{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .links a{display:flex;align-items:center;gap:12px;min-height:58px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:800;font-size:18px}
@@ -148,41 +201,71 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
 .links a:after{content:"←";font-weight:400;color:var(--bord)}
 .links a:hover{color:var(--bord)}
 
-.foot{background:var(--char);color:#d9d1c3;padding:44px 0 120px;font-size:14px;line-height:1.7}
-.foot .big{font-size:clamp(46px,14vw,110px);font-weight:900;line-height:.9;letter-spacing:-.04em;color:#f4f0e8;margin:0 0 20px}
+.foot{background:var(--char);color:#d9d1c3;padding:44px 0 124px;font-size:14px;line-height:1.7}
+.foot .big{font-size:clamp(48px,15vw,120px);font-weight:900;line-height:.88;letter-spacing:-.045em;color:#f4f0e8;margin:0 0 22px}
 .foot p{margin:0 0 8px;max-width:72ch}
 .foot a{color:#f4f0e8}
 
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:10px 12px;padding-bottom:calc(10px + env(safe-area-inset-bottom));background:var(--ivory);border-top:2px solid var(--ink)}
-.dock .btn{flex:1;min-height:52px;padding:0 12px}
-.dock .btn.alt{flex:0 0 38%}
+.dock .btn{flex:1;min-height:52px;padding:0 10px}
+.dock .btn.alt{flex:0 0 30%}
 
 @media (min-width:600px){
-  .grid{grid-template-columns:repeat(3,1fr)}
-  .grid .wide{grid-column:span 1;aspect-ratio:4/5}
+  .plate{margin:-110px auto 0;max-width:560px}
+  .grid{gap:4px}
 }
 @media (min-width:900px){
   .wrap{padding:0 40px}
   .nav{display:flex}
-  .top .btn{display:inline-flex}
+  .top .acct-link{display:inline-flex;min-height:44px;padding:0 16px;font-size:15px}
+  .top .side{display:flex;gap:10px}
   .dock{display:none}
   .foot{padding-bottom:48px}
-  .hero{padding:56px 0 80px}
-  .hero .wrap{grid-template-columns:1.25fr .9fr;align-items:center;gap:64px}
-  .portrait{justify-self:start}
-  .sec{padding:96px 0}
-  .grid{grid-template-columns:repeat(4,1fr);gap:8px}
-  .grid .wide{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
-  .grid .d2{grid-column:3/5;grid-row:3/5}
-  .more{grid-column:1/3;grid-row:3/5;padding:40px}
-  .more p{font-size:34px;letter-spacing:-.01em;max-width:16ch}
+  .hero{background:var(--ivory);color:var(--ink);border-bottom:2px solid var(--ink)}
+  .hero-photo{display:none}
+  .hero .wrap.hw{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;min-height:min(calc(100vh - 110px),800px);padding-top:40px;padding-bottom:40px}
+  .plate{margin:0;max-width:none;border:0;background:transparent;padding:0}
+  .plate:after{display:none}
+  .hero-text{padding:0}
+  .trip{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr auto;gap:10px;height:min(calc(100vh - 190px),680px)}
+  .trip figure{margin:0;position:relative;border:2px solid var(--ink);overflow:hidden;background:var(--char)}
+  .trip figure:nth-child(1){margin-top:0;margin-bottom:80px}
+  .trip figure:nth-child(2){margin-top:40px;margin-bottom:40px}
+  .trip figure:nth-child(3){margin-top:80px;margin-bottom:0}
+  .trip img{width:100%;height:100%;object-fit:cover}
+  .trip figcaption{position:absolute;bottom:0;right:0;background:var(--ivory);font-size:12px;font-weight:800;padding:3px 9px;border-top:2px solid var(--ink);border-left:2px solid var(--ink)}
+  .trip-credit{grid-column:1/-1;font-size:13px;color:var(--muted);margin:6px 0 0}
+  .trip-credit a{color:var(--ink);font-weight:800}
+  .sec{padding:100px 0}
+  .ig{display:grid;grid-template-columns:.8fr 1.6fr;gap:56px;align-items:start}
+  .ig .head{display:block}
+  .ig .head p{margin-top:16px}
   .menu li{grid-template-columns:70px 1fr 1fr;align-items:baseline;padding:28px 0}
   .menu p{grid-column:3}
-  .quotes{grid-template-columns:1.3fr 1fr;column-gap:56px}
-  .quotes .big{grid-row:span 3;border-bottom:0}
+  .ticket{display:grid;grid-template-columns:1fr 1.2fr}
+  .ticket .tt{padding:44px 40px}
+  .ticket .go{grid-column:1/-1;padding:22px 40px 26px}
+  .ticket .go small{flex:0 1 auto;align-self:center}
+  .ticket .go .btn{flex:0 0 auto}
+  .steps{padding:14px 0}
+  .steps li{padding:18px 36px}
+  .rv{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
+  .rv .head{display:block}
+  .rv .score{margin-top:26px}
+  blockquote.big{margin-top:30px}
   .visit{grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* iOS < 15: no flex gap / aspect-ratio */
+@supports not (aspect-ratio:1/1){
+  .grid a{height:0;padding-top:100%}
+  .grid img{position:absolute;top:0;left:0}
+  .ctas .btn,.ticket .go .btn,.hl li,.dock .btn{margin:0 0 8px 8px}
+  .dock{padding-bottom:calc(2px + env(safe-area-inset-bottom))}
+  .mark .mono{margin-left:10px}
+  .top .side .btn+.btn{margin-right:10px}
+  .score .stars i{margin:2px 3px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -193,74 +276,95 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
   <div class="wrap">
     <a class="mark" href="#top" aria-label="דוד רוקח, לראש העמוד">
       <span class="mono" aria-hidden="true">DR</span>
-      <span><b>דוד רוקח</b><small>מספרת גברים · באר שבע</small></span>
+      <span><b>דוד רוקח</b><small>ספר גברים · באר שבע</small></span>
     </a>
     <nav class="nav" aria-label="ניווט ראשי">
       <a href="#work">עבודות</a>
       <a href="#chair">בכיסא</a>
+      <a href="#book">תורים</a>
       <a href="#reviews">ביקורות</a>
       <a href="#visit">שעות והגעה</a>
     </nav>
-    <a class="btn red" href="booking.html">קביעת תור</a>
+    <div class="side">
+      <a class="btn alt acct-link" href="booking.html#account">האזור שלי</a>
+      <a class="btn red" href="booking.html">קביעת תור</a>
+    </div>
   </div>
 </header>
 
-<svg class="pole" viewBox="0 0 1200 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<svg class="pole" viewBox="0 0 1200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
   <defs>
-    <pattern id="pole" width="42" height="14" patternUnits="userSpaceOnUse" patternTransform="skewX(-45)">
-      <rect width="14" height="14" fill="#6e2423"/>
-      <rect x="14" width="14" height="14" fill="#f4f0e8"/>
-      <rect x="28" width="14" height="14" fill="#232220"/>
+    <pattern id="pole" width="36" height="12" patternUnits="userSpaceOnUse" patternTransform="skewX(-45)">
+      <rect width="12" height="12" fill="#6e2423"/>
+      <rect x="12" width="12" height="12" fill="#f4f0e8"/>
+      <rect x="24" width="12" height="12" fill="#1b1a18"/>
     </pattern>
   </defs>
-  <rect width="1200" height="14" fill="url(#pole)"/>
+  <rect width="1200" height="12" fill="url(#pole)"/>
 </svg>
 
 <main id="top">
   <section class="hero" aria-labelledby="h1">
-    <div class="wrap">
-      <div>
-        <p class="kicker"><span>DR BARBERSHOP</span><span>באר שבע</span></p>
-        <h1 id="h1">דוד<span class="l2">רוקח</span></h1>
-        <p class="sub"><strong>ספר גברים.</strong> בעל ניסיון של 12 שנים בתחום.</p>
-        <div class="facts">
-          <div><b>5.0</b><span>דירוג בגוגל</span></div>
-          <div><b>64</b><span>ביקורות בגוגל</span></div>
-        </div>
-        <div class="ctas">
-          <a class="btn red" href="booking.html">קביעת תור</a>
-          <a class="btn alt" href="tel:0529556182">052-955-6182</a>
+    <figure class="hero-photo">
+      <img src="img/curls.jpg" width="516" height="640" alt="תספורת לשיער מתולתל, מתוך האינסטגרם של דוד" fetchpriority="high">
+      <figcaption>צילום: <a href="https://www.instagram.com/david_rokach7/p/DfSrryKo5oW/" target="_blank" rel="noopener"><bdi dir="ltr">@david_rokach7</bdi></a></figcaption>
+    </figure>
+    <div class="wrap hw">
+      <div class="hero-text">
+        <div class="plate">
+          <p class="kicker"><span dir="ltr" lang="en">DR BARBERSHOP</span><span>באר שבע</span></p>
+          <h1 id="h1">דוד<span class="l2">רוקח</span></h1>
+          <p class="sub"><strong>ספר גברים.</strong> בעל ניסיון של 12 שנים בתחום.</p>
+          <div class="facts">
+            <div><b>5.0</b><span>דירוג בגוגל</span></div>
+            <div><b>64</b><span>ביקורות</span></div>
+            <div><b>12</b><span>שנים בתחום</span></div>
+          </div>
+          <div class="ctas">
+            <a class="btn red" href="booking.html">קביעת תור באתר</a>
+            <a class="btn alt" href="tel:0529556182">052-955-6182</a>
+          </div>
         </div>
       </div>
-      <figure class="portrait">
-        <a href="https://www.instagram.com/david_rokach7/p/DfSrryKo5oW/" target="_blank" rel="noopener">
-          <img src="img/curls.jpg" width="516" height="640" alt="תספורת לשיער מתולתל">
-        </a>
-        <figcaption><span>צילום: <bdi dir="ltr">@david_rokach7</bdi></span><a href="https://www.instagram.com/david_rokach7/p/DfSrryKo5oW/" target="_blank" rel="noopener">לפוסט באינסטגרם</a></figcaption>
-      </figure>
+      <div class="trip" aria-label="עבודות נבחרות">
+        <figure><img src="img/curls.jpg" width="516" height="640" alt="תספורת לשיער מתולתל"><figcaption>תלתלים</figcaption></figure>
+        <figure><img src="img/classic.jpg" width="516" height="640" alt="תספורת קלאסית עם נפח"><figcaption>קלאסי</figcaption></figure>
+        <figure><img src="img/crop.jpg" width="485" height="640" alt="תספורת קצרה עם פייד"><figcaption>קרופ</figcaption></figure>
+        <p class="trip-credit">צילומים: <a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener"><bdi dir="ltr">@david_rokach7</bdi></a> באינסטגרם</p>
+      </div>
     </div>
   </section>
 
   <div class="strip" aria-hidden="true">
-    <ul><li>תספורת גברים</li><li>TAPER FADE</li><li>אליהו הנביא 21</li><li>תור באפליקציה</li></ul>
+    <ul><li>תספורת גברים</li><li dir="ltr">TAPER FADE</li><li>אליהו הנביא 21</li><li>תור באתר</li></ul>
   </div>
 
   <section class="sec" id="work" aria-labelledby="h-work">
-    <div class="wrap">
+    <div class="wrap ig">
       <div class="head">
         <div><span class="num">01</span><h2 id="h-work">מהכיסא</h2></div>
         <p>עבודות מתוך האינסטגרם של דוד. לחיצה על תמונה פותחת את הפוסט המקורי.</p>
       </div>
-      <div class="grid">
-        <a class="wide" href="https://www.instagram.com/david_rokach7/p/DVgRdu_iDfV/" target="_blank" rel="noopener"><img src="img/taper.jpg" width="640" height="640" alt="טייפר פייד מאחור" loading="lazy"><span class="tag">טייפר פייד</span></a>
-        <a href="https://www.instagram.com/david_rokach7/p/DfKtpEKIThl/" target="_blank" rel="noopener"><img src="img/classic.jpg" width="516" height="640" alt="תספורת קלאסית עם נפח" loading="lazy"></a>
-        <a href="https://www.instagram.com/david_rokach7/p/De6di6Toz5D/" target="_blank" rel="noopener"><img src="img/crop.jpg" width="485" height="640" alt="תספורת קצרה עם פייד" loading="lazy"></a>
-        <a href="https://www.instagram.com/david_rokach7/p/DUv3xvpiOZF/" target="_blank" rel="noopener"><img src="img/slick.jpg" width="480" height="640" alt="תספורת מסורקת לאחור" loading="lazy"></a>
-        <a href="https://www.instagram.com/david_rokach7/p/DUEDG-viH0U/" target="_blank" rel="noopener"><img src="img/mullet.jpg" width="480" height="640" alt="תספורת מאלט מודרנית" loading="lazy"></a>
-        <a class="wide d2" href="https://www.instagram.com/david_rokach7/p/DQ7eAdFiEoJ/" target="_blank" rel="noopener"><img src="img/design.jpg" width="640" height="640" alt="פייד עם עיצוב בצד" loading="lazy"></a>
-        <div class="more"><p>עוד עבודות והיילייט <span dir="ltr" lang="en">Taper Fade</span> מחכים באינסטגרם.</p><a class="btn alt" href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener"><bdi dir="ltr">@david_rokach7</bdi></a></div>
+      <div>
+        <div class="prof">
+          <div class="av"><img src="img/classic.jpg" width="516" height="640" alt="" loading="lazy"></div>
+          <div class="h"><a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener">@david_rokach7</a></div>
+          <div class="s"><b>1,414</b> עוקבים · דוד רוקח | ספר גברים<br>נבדק ב-18.12.2026</div>
+        </div>
+        <ul class="hl" aria-label="היילייטס באינסטגרם">
+          <li><a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener">Barber-shop<span>היילייט</span></a></li>
+          <li><a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener">•Taper Fade•<span>היילייט</span></a></li>
+        </ul>
+        <div class="grid">
+          <a href="https://www.instagram.com/david_rokach7/p/DVgRdu_iDfV/" target="_blank" rel="noopener"><img src="img/taper.jpg" width="640" height="640" alt="טייפר פייד מאחור" loading="lazy"><span class="tag">טייפר פייד</span></a>
+          <a href="https://www.instagram.com/david_rokach7/p/DfKtpEKIThl/" target="_blank" rel="noopener"><img src="img/classic.jpg" width="516" height="640" alt="תספורת קלאסית עם נפח" loading="lazy"><span class="tag">קלאסי עם נפח</span></a>
+          <a href="https://www.instagram.com/david_rokach7/p/De6di6Toz5D/" target="_blank" rel="noopener"><img src="img/crop.jpg" width="485" height="640" alt="תספורת קצרה עם פייד" loading="lazy"><span class="tag">קצר עם פייד</span></a>
+          <a href="https://www.instagram.com/david_rokach7/p/DUv3xvpiOZF/" target="_blank" rel="noopener"><img src="img/slick.jpg" width="480" height="640" alt="תספורת מסורקת לאחור" loading="lazy"><span class="tag">מסורק לאחור</span></a>
+          <a href="https://www.instagram.com/david_rokach7/p/DUEDG-viH0U/" target="_blank" rel="noopener"><img src="img/mullet.jpg" width="480" height="640" alt="תספורת מאלט מודרנית" loading="lazy"><span class="tag">מאלט</span></a>
+          <a href="https://www.instagram.com/david_rokach7/p/DQ7eAdFiEoJ/" target="_blank" rel="noopener"><img src="img/design.jpg" width="640" height="640" alt="פייד עם עיצוב בצד" loading="lazy"><span class="tag">פייד עם עיצוב</span></a>
+        </div>
+        <p class="credit">כל התמונות: <a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener"><bdi dir="ltr">@david_rokach7</bdi> באינסטגרם</a></p>
       </div>
-      <p class="credit">תמונות: <a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener"><bdi dir="ltr">@david_rokach7</bdi> באינסטגרם</a></p>
     </div>
   </section>
 
@@ -268,26 +372,56 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
     <div class="wrap">
       <div class="head">
         <div><span class="num">02</span><h2 id="h-chair">בכיסא</h2></div>
+        <p>מה שדוד מראה ומפרסם בעצמו.</p>
       </div>
       <ul class="menu">
         <li><span class="n">01</span><b>תספורת גברים</b><p>אליהו הנביא 21, באר שבע.</p></li>
-        <li><span class="n">02</span><b lang="en" dir="ltr">Taper Fade</b><p>היילייט ייעודי באינסטגרם. <a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener">לצפייה</a></p></li>
-        <li><span class="n">03</span><b>תורים באפליקציה</b><p>קובעים תור מראש דרך <a href="https://eztor.io/davidr" target="_blank" rel="noopener">eztor.io/davidr</a></p></li>
+        <li><span class="n">02</span><b lang="en" dir="ltr">Taper Fade</b><p>יש לו היילייט שלם באינסטגרם. <a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener">לצפייה</a></p></li>
+        <li><span class="n">03</span><b>תור מראש</b><p>קובעים כאן באתר, ומקבלים אישור ותזכורת.</p></li>
       </ul>
       <p class="note">מחירון לא פורסם במקורות הציבוריים. לפרטים: <a href="tel:0529556182">052-955-6182</a></p>
     </div>
   </section>
 
-  <section class="sec" id="reviews" aria-labelledby="h-rev">
+  <section class="sec bookband" id="book" aria-labelledby="h-book">
     <div class="wrap">
-      <div class="head">
-        <div><span class="num">03</span><h2 id="h-rev">מה אומרים</h2></div>
-        <p class="rating"><b>5.0</b><span>מתוך 64 ביקורות בגוגל מפות</span></p>
+      <div class="ticket">
+        <div class="tt">
+          <span class="num">03</span>
+          <h2 id="h-book">תור בשלוש לחיצות</h2>
+          <p>בלי להוריד אפליקציה. בוחרים, מאשרים, והתור אצל דוד.</p>
+        </div>
+        <ol class="steps">
+          <li><div><b>בוחרים תספורת</b><span>תספורת גברים או <span dir="ltr" lang="en" style="display:inline;color:inherit;font-size:inherit">Taper Fade</span>.</span></div></li>
+          <li><div><b>בוחרים יום ושעה</b><span>רק שעות פנויות, לפי שעות הפתיחה.</span></div></li>
+          <li><div><b>שם וטלפון, וזהו</b><span>מי שנכנס לאזור האישי מקבל תזכורת לפני התור והודעה אם משהו השתנה.</span></div></li>
+        </ol>
+        <div class="go">
+          <a class="btn red" href="booking.html">לקביעת תור</a>
+          <a class="btn alt" href="booking.html#account">האזור האישי</a>
+          <small>מעדיפים את האפליקציה? <a href="https://eztor.io/davidr" target="_blank" rel="noopener">eztor.io/davidr</a></small>
+        </div>
       </div>
-      <div class="quotes">
+    </div>
+  </section>
+
+  <section class="sec" id="reviews" aria-labelledby="h-rev" style="padding-top:0">
+    <div class="wrap rv">
+      <div class="head">
+        <div><span class="num">04</span><h2 id="h-rev">מה אומרים עליו</h2></div>
+        <div class="score">
+          <b>5.0</b>
+          <div><div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><span>מתוך 64 ביקורות בגוגל מפות<br>נבדק ב-18.12.2026</span></div>
+        </div>
         <blockquote class="big">
           <p>פשוט מקצוען אצלו כבר 11 שנים מרוצה מתספורת לתספורת!!</p>
           <footer><b>אופק ד.</b><span>Google Maps · לפני 11 חודשים</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%93%D7%95%D7%93+%D7%A8%D7%95%D7%A7%D7%97+%D7%9E%D7%A1%D7%A4%D7%A8%D7%AA+%D7%92%D7%91%D7%A8%D7%99%D7%9D+%D7%90%D7%9C%D7%99%D7%94%D7%95+%D7%94%D7%A0%D7%91%D7%99%D7%90+21+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2" target="_blank" rel="noopener">למקור</a></footer>
+        </blockquote>
+      </div>
+      <div class="quotes">
+        <blockquote>
+          <p>״ספר מקצועי ושירות אדיב מאוד, הנחות לסטודנטים! מומלץ מאוד לכל מי שבסביבה (יושב מאחורי בית הכנסת רפאל, יש להירשם באפליקציה מראש)״</p>
+          <footer><b>Elay B.</b><span>Google Maps · לפני 8 חודשים</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%93%D7%95%D7%93+%D7%A8%D7%95%D7%A7%D7%97+%D7%9E%D7%A1%D7%A4%D7%A8%D7%AA+%D7%92%D7%91%D7%A8%D7%99%D7%9D+%D7%90%D7%9C%D7%99%D7%94%D7%95+%D7%94%D7%A0%D7%91%D7%99%D7%90+21+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2" target="_blank" rel="noopener">למקור</a></footer>
         </blockquote>
         <blockquote>
           <p>״מקום קטן ומיוחד שירות סוף הדרך, ספר חיובי, יודע לספר קולט מהר איך לספר ומה צריך ממליץ בחום״</p>
@@ -298,17 +432,21 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
           <footer><b>Osher M.</b><span>Google Maps · לפני 11 חודשים</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%93%D7%95%D7%93+%D7%A8%D7%95%D7%A7%D7%97+%D7%9E%D7%A1%D7%A4%D7%A8%D7%AA+%D7%92%D7%91%D7%A8%D7%99%D7%9D+%D7%90%D7%9C%D7%99%D7%94%D7%95+%D7%94%D7%A0%D7%91%D7%99%D7%90+21+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2" target="_blank" rel="noopener">למקור</a></footer>
         </blockquote>
         <blockquote>
-          <p>״ספר מקצועי ושירות אדיב מאוד, הנחות לסטודנטים! מומלץ מאוד לכל מי שבסביבה …״</p>
-          <footer><b>Elay B.</b><span>Google Maps · לפני 8 חודשים</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%93%D7%95%D7%93+%D7%A8%D7%95%D7%A7%D7%97+%D7%9E%D7%A1%D7%A4%D7%A8%D7%AA+%D7%92%D7%91%D7%A8%D7%99%D7%9D+%D7%90%D7%9C%D7%99%D7%94%D7%95+%D7%94%D7%A0%D7%91%D7%99%D7%90+21+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2" target="_blank" rel="noopener">למקור</a></footer>
+          <p>״כמה שנים שאני לקוח של דוד ספר מקצוען ברמה גבוהה ואיש יקר מאוד״</p>
+          <footer><b>assaf d.</b><span>Google Maps · לפני שנה</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%93%D7%95%D7%93+%D7%A8%D7%95%D7%A7%D7%97+%D7%9E%D7%A1%D7%A4%D7%A8%D7%AA+%D7%92%D7%91%D7%A8%D7%99%D7%9D+%D7%90%D7%9C%D7%99%D7%94%D7%95+%D7%94%D7%A0%D7%91%D7%99%D7%90+21+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2" target="_blank" rel="noopener">למקור</a></footer>
+        </blockquote>
+        <blockquote>
+          <p>״ספר מקצוען עם סבלנות ויודע מה הוא עושה״</p>
+          <footer><b>רן א.</b><span>Google Maps · לפני 11 חודשים</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%93%D7%95%D7%93+%D7%A8%D7%95%D7%A7%D7%97+%D7%9E%D7%A1%D7%A4%D7%A8%D7%AA+%D7%92%D7%91%D7%A8%D7%99%D7%9D+%D7%90%D7%9C%D7%99%D7%94%D7%95+%D7%94%D7%A0%D7%91%D7%99%D7%90+21+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2" target="_blank" rel="noopener">למקור</a></footer>
         </blockquote>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="visit" aria-labelledby="h-visit">
+  <section class="sec" id="visit" aria-labelledby="h-visit" style="border-top:2px solid var(--ink)">
     <div class="wrap">
       <div class="head">
-        <div><span class="num">04</span><h2 id="h-visit">שעות והגעה</h2></div>
+        <div><span class="num">05</span><h2 id="h-visit">שעות והגעה</h2></div>
       </div>
       <div class="visit">
         <div class="sign">
@@ -329,7 +467,6 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
           <p class="city">באר שבע</p>
           <ul class="links">
             <li><a href="booking.html">קביעת תור<span>באתר</span></a></li>
-            <li><a href="https://eztor.io/davidr" target="_blank" rel="noopener">תור באפליקציה<span>eztor.io/davidr</span></a></li>
             <li><a href="tel:0529556182">טלפון<span>052-955-6182</span></a></li>
             <li><a href="https://www.instagram.com/david_rokach7/" target="_blank" rel="noopener">אינסטגרם<span>@david_rokach7</span></a></li>
             <li><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%93%D7%95%D7%93+%D7%A8%D7%95%D7%A7%D7%97+%D7%9E%D7%A1%D7%A4%D7%A8%D7%AA+%D7%92%D7%91%D7%A8%D7%99%D7%9D+%D7%90%D7%9C%D7%99%D7%94%D7%95+%D7%94%D7%A0%D7%91%D7%99%D7%90+21+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2" target="_blank" rel="noopener">גוגל מפות<span>Google Maps</span></a></li>
@@ -352,7 +489,8 @@ tr.today th:after{content:"היום";font-size:11px;font-weight:800;background:v
 
 <nav class="dock" aria-label="פעולות מהירות">
   <a class="btn red" href="booking.html">קביעת תור</a>
-  <a class="btn alt" href="tel:0529556182">התקשרו</a>
+  <a class="btn alt" href="booking.html#account">האזור שלי</a>
+  <a class="btn alt" href="tel:0529556182" aria-label="התקשרו 052-955-6182">חיוג</a>
 </nav>
 
 <script>
