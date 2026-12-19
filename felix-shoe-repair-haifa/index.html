@@ -4,133 +4,396 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>סנדלריה פליקס – סקיצת אתר (דמו)</title>
+<title>סנדלריה פליקס · חניתה 64, חיפה</title>
+<meta name="description" content="סנדלר בחיפה – תיקון נעליים, מגפיים, חגורות. חניתה 64, חיפה · 054-748-9822">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&amp;family=Rubik:wght@500;700;900&amp;display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg: #f3efe8; --ink: #1f1c19; --accent: #7a4a2a; --accent2: #3f5548;
-  --line: #d1cdc7;
-  --soft: #d6d6ce;
-  --dash: #a9a5a0;
+:root{
+  --cream:#f4ede1;
+  --paper:#fbf8f2;
+  --ink:#221a14;
+  --brown:#3a2619;
+  --cognac:#9a5326;
+  --cognac-ink:#7c3f18;
+  --tan:#d9b48a;
+  --green:#2f4a3a;
+  --line:#cdbda6;
+  --muted:#5a4a3c;
 }
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.7 "Assistant", system-ui, sans-serif; }
-h1, h2, h3 { font-family: "Rubik", serif; line-height: 1.2; margin: 0 0 .5em; font-weight: 700; }
-a { color: var(--accent); text-underline-offset: 3px; }
-.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-.demo-bar { position: sticky; top: 0; z-index: 10; background: var(--ink); color: var(--bg); font-size: .875rem; text-align: center; padding: 8px 16px; }
-header.top { border-bottom: 1px solid var(--line); }
-header.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 14px; flex-wrap: wrap; }
-.brand { font-family: "Rubik", serif; font-weight: 700; font-size: 1.15rem; }
-nav a { color: var(--ink); text-decoration: none; margin-inline-start: 16px; font-size: .95rem; }
-nav a:hover { color: var(--accent); }
-.hero { padding: 64px 0 48px; }
-.kicker { color: var(--accent); font-weight: 700; letter-spacing: .02em; margin: 0 0 10px; }
-.hero h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); max-width: 18ch; }
-.hero .lead { font-size: 1.2rem; max-width: 46ch; margin: 0 0 24px; }
-.rating { margin: 0 0 28px; }
-.rating strong { color: var(--accent); font-size: 1.3rem; }
-.muted { opacity: .7; font-size: .9em; }
-.ctas { display: flex; flex-wrap: wrap; gap: 10px; }
-.btn { display: inline-block; padding: 12px 20px; border: 1.5px solid var(--ink); border-radius: 6px; color: var(--ink); text-decoration: none; font-weight: 500; min-height: 48px; }
-.btn:hover { background: var(--soft); }
-.btn-main { background: var(--accent); border-color: var(--accent); color: #fff; }
-.btn-main:hover { background: var(--ink); border-color: var(--ink); }
-section { padding: 48px 0; border-top: 1px solid var(--line); }
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-ul.services { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
-ul.services li { background: var(--soft); border-inline-start: 3px solid var(--accent); padding: 12px 14px; border-radius: 4px; }
-.note { font-size: .9rem; opacity: .75; margin-top: 14px; }
-.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-.quote { margin: 0; background: #fffdf9; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
-.quote blockquote { margin: 0 0 12px; font-size: 1.05rem; }
-.quote figcaption { font-size: .85rem; opacity: .8; }
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.ph { aspect-ratio: 4/3; border: 2px dashed var(--dash); border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 14px; background: var(--soft); }
-.ph span { font-weight: 700; margin-bottom: 6px; }
-.ph small { font-size: .8rem; opacity: .75; line-height: 1.5; }
-table.hours { width: 100%; border-collapse: collapse; }
-table.hours th, table.hours td { text-align: start; padding: 10px 6px; border-bottom: 1px solid var(--line); }
-table.hours tr.today { background: var(--soft); font-weight: 700; }
-table.hours tr.today th::after { content: " · היום"; color: var(--accent); font-weight: 500; }
-ul.links { list-style: none; padding: 0; margin: 0; }
-ul.links li { padding: 8px 0; border-bottom: 1px solid var(--line); }
-footer { background: var(--ink); color: var(--bg); padding: 36px 0 48px; font-size: .9rem; }
-footer a { color: var(--bg); }
-footer h3 { font-size: 1rem; }
-footer ul { padding-inline-start: 18px; margin: 8px 0 0; }
-footer li { word-break: break-all; }
-@media (max-width: 760px) {
-  .grid2 { grid-template-columns: 1fr; gap: 28px; }
-  .gallery { grid-template-columns: 1fr; }
-  nav { display: none; }
-  .hero { padding: 40px 0 32px; }
-  .btn { flex: 1 1 100%; text-align: center; }
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Heebo,Arial,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+h1,h2,h3{font-family:Rubik,Heebo,Arial,sans-serif;line-height:1.15;margin:0}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;right:-9999px}
+.skip:focus{right:12px;top:44px;background:var(--paper);padding:8px 12px;z-index:20}
+
+.demo{background:var(--brown);color:#f4ede1;font-size:13px;line-height:1.5;text-align:center;padding:8px 14px;letter-spacing:.01em}
+
+.top{border-bottom:1px solid var(--line);background:var(--cream)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.label{display:inline-flex;flex-direction:column;align-items:center;background:var(--cognac);color:#fbf3e6;padding:7px 18px 6px;border-radius:6px;position:relative;text-decoration:none;line-height:1.1}
+.label::before{content:"";position:absolute;inset:4px;border:1.5px dashed #f1d9bd;border-radius:3px;pointer-events:none}
+.label b{font-family:Rubik,Heebo,sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em}
+.label small{font-size:11.5px;opacity:.95;margin-top:2px}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a.t{display:none;text-decoration:none;font-weight:500;padding:12px 12px;border-radius:4px}
+.nav a.t:hover{background:#ebe1d1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:4px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-dark{background:var(--brown);color:#fbf3e6}
+.btn-dark:hover{background:#2a1b11}
+.btn-line{border-color:var(--brown);color:var(--brown);background:transparent}
+.btn-line:hover{background:#ebe1d1}
+.btn-green{background:var(--green);color:#f4ede1}
+.btn-green:hover{background:#233a2d}
+
+.stitch{display:block;width:100%;height:14px;color:var(--cognac)}
+
+/* HERO */
+.hero{padding:34px 0 10px}
+.hero .wrap{display:grid;gap:28px}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:14.5px;color:var(--muted);margin-bottom:18px}
+.kicker span{display:inline-block}
+.kicker .h1{font-size:15px;font-weight:700;color:var(--cognac-ink);letter-spacing:.02em}
+.kicker .dot{width:5px;height:5px;background:var(--cognac);border-radius:50%}
+.bigq{margin:0;position:relative}
+.bigq .mark{font-family:Rubik,sans-serif;font-weight:900;color:var(--cognac);font-size:84px;line-height:.6;display:block;height:36px}
+.bigq p{margin:0;font-family:Rubik,Heebo,sans-serif;font-weight:500;font-size:22px;line-height:1.45;color:var(--ink)}
+.bigq p .lead{display:block;font-weight:900;font-size:56px;line-height:1.02;letter-spacing:-.01em;color:var(--brown);margin-bottom:14px}
+.bigq p .u{text-decoration:underline;text-decoration-style:dashed;text-decoration-color:var(--cognac);text-decoration-thickness:2px;text-underline-offset:6px}
+.cite{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:18px;font-size:15px;color:var(--muted)}
+.cite b{color:var(--ink);font-weight:700}
+.cite a{color:var(--cognac-ink);font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+.photo-frame{position:relative;margin:0;background:var(--paper);padding:12px;border-radius:6px;border:1px solid var(--line)}
+.photo-frame img{width:100%;border-radius:3px;aspect-ratio:16/10;object-fit:cover}
+.photo-frame::after{content:"";position:absolute;inset:5px;border:1.5px dashed var(--tan);border-radius:4px;pointer-events:none}
+.photo-frame figcaption{font-size:14px;color:var(--muted);padding:10px 4px 0}
+.stamp{position:absolute;top:-18px;left:-6px;width:112px;height:112px;border-radius:50%;background:var(--green);color:#f4ede1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-9deg);z-index:2;text-decoration:none}
+.stamp::before{content:"";position:absolute;inset:6px;border:1.5px dashed #c9d6c9;border-radius:50%}
+.stamp b{font-family:Rubik,sans-serif;font-size:34px;font-weight:700;line-height:1}
+.stamp small{font-size:12px;line-height:1.3;margin-top:4px}
+
+/* SECTION HEAD */
+.sec{padding:56px 0}
+.sec-head{display:flex;flex-direction:column;gap:6px;margin-bottom:26px}
+.sec-head .no{font-family:Rubik,sans-serif;font-weight:700;color:var(--cognac-ink);font-size:14px;letter-spacing:.08em}
+.sec-head h2{font-size:34px;font-weight:700;color:var(--brown)}
+.sec-head p{margin:4px 0 0;color:var(--muted);max-width:56ch}
+
+/* BENCH */
+.bench{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.repairs{display:grid;grid-template-columns:1fr;gap:26px}
+.repair{margin:0;position:relative}
+.repair .ph{background:#e7dccb;border-radius:4px;overflow:hidden}
+.repair img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tag{position:relative;display:inline-flex;align-items:center;gap:10px;margin-top:-22px;margin-right:16px;background:#f3e3c9;color:var(--ink);padding:9px 16px 9px 14px;border:1px solid #d7bd97;border-radius:3px 3px 3px 3px;font-weight:500;font-size:15.5px;transform:rotate(-1.5deg);max-width:calc(100% - 32px)}
+.tag::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--paper);border:1.5px solid #b8976b;flex:none}
+.tag i{font-style:normal;font-family:Rubik,sans-serif;font-weight:700;color:var(--cognac-ink);font-size:13px}
+.repair:nth-child(2n) .tag{transform:rotate(1.5deg)}
+
+/* SERVICES TAGS */
+.services{display:flex;flex-wrap:wrap;gap:14px;list-style:none;margin:0;padding:0}
+.svc{position:relative;background:var(--cognac);color:#fbf3e6;padding:16px 22px 16px 22px;padding-right:40px;border-radius:5px 26px 26px 5px;font-family:Rubik,Heebo,sans-serif;font-weight:500;font-size:19px;line-height:1.3;min-height:56px;display:flex;align-items:center}
+.svc::before{content:"";position:absolute;right:14px;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;background:var(--cream)}
+.svc::after{content:"";position:absolute;inset:5px;border:1.5px dashed #f1d4b1;border-radius:3px 21px 21px 3px;pointer-events:none}
+.svc:nth-child(3n+2){background:var(--brown)}
+.svc:nth-child(3n+2)::after{border-color:#b89676}
+.svc:nth-child(5){background:var(--green)}
+.svc:nth-child(5)::after{border-color:#a9bfae}
+.svc-note{margin:20px 0 0;font-size:14.5px;color:var(--muted)}
+
+/* WORKSHOP */
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.shop figure{margin:0;position:relative}
+.shop img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.shop .a{grid-column:1 / -1}
+.shop .a img{aspect-ratio:16/9}
+.shop .b img,.shop .c img{aspect-ratio:3/4}
+.shop figcaption{position:absolute;bottom:10px;right:10px;background:var(--paper);color:var(--ink);font-size:13.5px;padding:4px 10px;border-radius:3px}
+.shop-text{margin-top:26px}
+.shop-text p{margin:0 0 12px}
+.shop-text .big{font-family:Rubik,sans-serif;font-weight:700;font-size:26px;line-height:1.3;color:var(--brown)}
+
+/* TICKETS */
+.tickets{display:grid;grid-template-columns:1fr;gap:20px}
+.ticket{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:26px 22px 20px;margin:0}
+.ticket::before{content:"";position:absolute;top:0;right:22px;left:22px;border-top:2px dashed var(--line)}
+.ticket .num{position:absolute;top:-13px;right:18px;background:var(--cream);padding:0 8px;font-family:Rubik,sans-serif;font-weight:700;font-size:13px;color:var(--cognac-ink);letter-spacing:.06em}
+.ticket blockquote{margin:0;font-size:18px;line-height:1.65}
+.ticket footer{margin-top:14px;padding-top:12px;border-top:1px solid #e6dccc;font-size:14.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.ticket footer b{color:var(--ink)}
+.ticket footer a{color:var(--cognac-ink);font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+
+/* VISIT */
+.visit{background:var(--brown);color:#f4ede1}
+.visit .sec-head h2{color:#fbf3e6}
+.visit .sec-head .no{color:var(--tan)}
+.visit-grid{display:grid;gap:28px}
+.visit figure{margin:0;border:1.5px dashed #8b6a4e;padding:8px;border-radius:6px}
+.visit figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
+.visit figcaption{font-size:14px;color:#d8c6b1;padding:8px 4px 0}
+.addr{font-family:Rubik,sans-serif;font-weight:700;font-size:30px;line-height:1.2;color:#fbf3e6;margin:0}
+.phone{display:inline-block;margin-top:8px;font-family:Rubik,sans-serif;font-weight:500;font-size:24px;color:var(--tan);text-decoration:none;direction:ltr;min-height:44px;line-height:44px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:500;font-size:15px;background:#4a3324;padding:6px 12px;border-radius:3px;min-height:34px}
+.status .led{width:9px;height:9px;border-radius:50%;background:#b9a48d}
+.status.open .led{background:#8fc29e}
+.hours{width:100%;border-collapse:collapse;margin-top:22px;font-size:16.5px}
+.hours th,.hours td{text-align:right;padding:11px 10px;border-bottom:1px dashed #6e5340;font-weight:400}
+.hours td{text-align:left;direction:ltr;font-variant-numeric:tabular-nums}
+.hours td.closed{direction:rtl}
+.hours tr.today{background:#4a3324}
+.hours tr.today th{font-weight:700;color:#fbf3e6}
+.hours tr.today th::after{content:" · היום";color:var(--tan);font-weight:500;font-size:14px}
+.go{display:grid;grid-template-columns:1fr;gap:10px;margin-top:26px}
+.visit .btn-line{border-color:#e8d9c6;color:#fbf3e6}
+.visit .btn-line:hover{background:#4a3324}
+.visit .btn-cognac{background:var(--cognac);color:#fff8ee}
+.visit .btn-cognac:hover{background:#87471f}
+.src-note{font-size:13.5px;color:#cdb9a2;margin-top:16px}
+.src-note a{color:#f0dcc4}
+
+.foot{padding:30px 0 100px;font-size:14px;color:var(--muted)}
+.foot p{margin:0 0 8px}
+.foot a{color:var(--cognac-ink)}
+
+.dock{position:fixed;bottom:0;right:0;left:0;z-index:10;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--cream);border-top:1px solid var(--line)}
+.dock .btn{padding:10px 8px;font-size:15.5px}
+
+@media (min-width:560px){
+  .repairs{grid-template-columns:1fr 1fr}
+  .tickets{grid-template-columns:1fr 1fr}
+  .go{grid-template-columns:1fr 1fr 1fr}
 }
+@media (min-width:900px){
+  body{font-size:18px}
+  .nav a.t{display:inline-block}
+  .dock{display:none}
+  .foot{padding-bottom:40px}
+  .hero{padding:56px 0 30px}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .bigq .mark{font-size:120px;height:50px}
+  .bigq p{font-size:27px}
+  .bigq p .lead{font-size:104px}
+  .photo-frame img{aspect-ratio:4/5}
+  .stamp{width:132px;height:132px;top:-26px;left:-26px}
+  .stamp b{font-size:40px}
+  .sec{padding:84px 0}
+  .sec-head h2{font-size:46px}
+  .repairs{grid-template-columns:repeat(12,1fr);gap:30px 26px}
+  .repair:nth-child(1){grid-column:1 / span 7}
+  .repair:nth-child(2){grid-column:8 / span 5;margin-top:70px}
+  .repair:nth-child(3){grid-column:1 / span 5}
+  .repair:nth-child(4){grid-column:6 / span 7;margin-top:-50px}
+  .svc{font-size:22px;padding:20px 30px 20px 26px;padding-right:46px}
+  .shop-wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+  .shop-text{margin-top:0}
+  .shop-text .big{font-size:32px}
+  .tickets{grid-template-columns:1.3fr 1fr;align-items:start;gap:30px}
+  .ticket:nth-child(2){margin-top:46px}
+  .ticket blockquote{font-size:21px}
+  .visit-grid{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .addr{font-size:40px}
+  .go{grid-template-columns:1fr}
+}
+@media (min-width:1100px){
+  .go{grid-template-columns:1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="demo-bar" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
-<header class="top"><div class="wrap">
-  <div class="brand">סנדלריה פליקס</div>
-  <nav aria-label="ניווט"><a href="#services">מה עושים כאן</a><a href="#reviews">ביקורות</a><a href="#visit">שעות וכתובת</a></nav>
-</div></header>
-<main>
-<div class="hero"><div class="wrap">
-  <p class="kicker">סנדלריה · חיפה</p>
-  <h1>סנדלריה פליקס</h1>
-  <p class="lead">סנדלר בחיפה – תיקון נעליים, מגפיים, חגורות</p>
-  <p class="rating"><strong>4.9</strong> מתוך 5 · 60 ביקורות בגוגל <span class="muted">(נבדק 18.12.2026)</span></p>
-  <div class="ctas"><a class="btn btn-main" href="tel:0547489822">התקשרו 054-748-9822</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">ניווט בגוגל מפות</a><a class="btn" href="https://waze.com/ul?q=%D7%97%D7%A0%D7%99%D7%AA%D7%94%2064%2C%20%D7%97%D7%99%D7%A4%D7%94&amp;navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a></div>
-</div></div>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<div class="demo" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
 
-<section id="services"><div class="wrap">
-  <h2>מה עושים כאן</h2>
-  <ul class="services"><li>החלפת עקבים</li><li>תיקון והדבקת סוליות</li><li>תיקון מגפיים</li><li>תיקון ותפירת חגורות</li><li>ניקוי נעלי עור</li></ul>
-  <p class="note">הרשימה מבוססת על מידע ציבורי (גוגל, ביקורות, רשתות). אינה מחירון ואינה רשימה סופית.</p>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <h2>מה אומרים הלקוחות</h2>
-  <div class="quotes"><figure class="quote"><blockquote dir="auto">"אין על פליקס. חוזרת אליו כל כמה שנים להחליף עקב. אדם מדהים, שירותי, סבלני. ואין על העבודה שלו! נשמר שנים! …"</blockquote><figcaption>sveta k. · Google Maps · לפני 4 ימים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"באתי עם חגורת בד עם מנגנון מסובך ותקוע  שפליקס לא הכיר. תוך כמה דקות של צחוקים ונסיונות למד את הדגם, הבין מה לעשות וסידר הכל ותפר מה שצריך. מקצועי וחברותי"</blockquote><figcaption>Guy S. · Google Maps · לפני חודשיים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"פליקס מקצועי מאוד ואדיב מאוד נעים וסובלני, ואוהב להסביר כי המקצוע שלו והנעליים שלנו חשובות לו וזה מקסים לראות!"</blockquote><figcaption>lia o. · Google Maps · לפני 11 חודשים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"שירות מקצועי ואווירה טובה ונעימה . ומחירים הוגנים"</blockquote><figcaption>Barak K. · Google Maps · לפני חודש · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure></div>
-</div></section>
-
-<section id="gallery"><div class="wrap">
-  <h2>גלריה</h2>
-  <div class="gallery"><div class="ph"><span>עבודת תיקון – לפני</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>עבודת תיקון – אחרי</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>הסדנה</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div></div>
-</div></section>
-
-<section id="visit"><div class="wrap grid2">
-  <div>
-    <h2>שעות פתיחה</h2>
-    <table class="hours" id="hours"><tr data-days="0,1,2,3,4"><th>א׳–ה׳</th><td>9:00–17:00</td></tr><tr data-days="5"><th>ו׳</th><td>9:00–13:00</td></tr><tr data-days="6"><th>שבת</th><td>סגור</td></tr></table>
-    <p class="note">שעות לפי גוגל מפות (18.12.2026). מומלץ לוודא טלפונית.</p>
+<header class="top">
+  <div class="wrap">
+    <a class="label" href="#main" aria-label="סנדלריה פליקס – לראש העמוד"><b>סנדלריה פליקס</b><small>חניתה 64 · חיפה</small></a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a class="t" href="#bench">תיקונים</a>
+      <a class="t" href="#services">שירותים</a>
+      <a class="t" href="#words">לקוחות</a>
+      <a class="t" href="#visit">שעות והגעה</a>
+      <a class="btn btn-dark" href="tel:+972547489822"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>התקשרו</a>
+    </nav>
   </div>
-  <div>
-    <h2>כתובת וקישורים</h2>
-    <p>חניתה 64, חיפה</p>
-    <p><a href="tel:0547489822">054-748-9822</a></p>
-    <ul class="links"><li><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">גוגל מפות וביקורות</a></li><li><a href="https://www.d.co.il/80164054/36330/" target="_blank" rel="noopener">דפי זהב</a></li></ul>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker"><h1 class="h1">סנדלריה פליקס</h1><i class="dot" aria-hidden="true"></i><span>חניתה 64, חיפה</span><i class="dot" aria-hidden="true"></i><span>תיקון נעליים, מגפיים, חגורות</span></div>
+      <figure class="bigq" style="margin:0">
+        <span class="mark" aria-hidden="true">&#8221;</span>
+        <blockquote style="margin:0"><p><span class="lead">אין על פליקס.</span>חוזרת אליו כל כמה שנים להחליף עקב. אדם מדהים, שירותי, סבלני. <span class="u">ואין על העבודה שלו!</span> נשמר שנים! …</p></blockquote>
+        <figcaption class="cite"><b><bdi>sveta k.</bdi></b><span>· ביקורת ב-Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></figcaption>
+      </figure>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="tel:+972547489822"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>054-748-9822</a>
+        <a class="btn btn-line" href="#visit">שעות פתיחה והגעה</a>
+      </div>
+    </div>
+    <figure class="photo-frame">
+      <a class="stamp" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener" aria-label="דירוג 4.9 מתוך 60 ביקורות בגוגל מפות"><b>4.9</b><small>60 ביקורות<br>בגוגל מפות</small></a>
+      <img src="img/counter.jpg" alt="פליקס בדלפק הסנדלריה" width="1400" height="788" fetchpriority="high">
+      <figcaption>פליקס בדלפק הסנדלריה</figcaption>
+    </figure>
   </div>
-</div></section>
+</section>
+
+<svg class="stitch" viewBox="0 0 1200 14" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="7" x2="1200" y2="7" stroke="currentColor" stroke-width="2" stroke-dasharray="14 9"/></svg>
+
+<section class="sec bench" id="bench">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">01 · על השולחן</span>
+      <h2>עבודות שיצאו מהסדנה</h2>
+      <p>תמונות של תיקונים מתוך עמוד העסק בגוגל מפות.</p>
+    </div>
+    <div class="repairs">
+      <figure class="repair"><div class="ph"><img src="img/boots.jpg" alt="מגפי עקב אחרי תיקון" width="1400" height="1050" loading="lazy"></div><figcaption class="tag"><i>01</i>מגפי עקב אחרי תיקון</figcaption></figure>
+      <figure class="repair"><div class="ph"><img src="img/loafers.jpg" alt="החלפת סוליה לנעלי זמש" width="1400" height="1050" loading="lazy"></div><figcaption class="tag"><i>02</i>החלפת סוליה לנעלי זמש</figcaption></figure>
+      <figure class="repair"><div class="ph"><img src="img/sandal.jpg" alt="תיקון סוליה לסנדל" width="1400" height="1050" loading="lazy"></div><figcaption class="tag"><i>03</i>תיקון סוליה לסנדל</figcaption></figure>
+      <figure class="repair"><div class="ph"><img src="img/sole.jpg" alt="סוליה חדשה לנעל עור" width="1400" height="1050" loading="lazy"></div><figcaption class="tag"><i>04</i>סוליה חדשה לנעל עור</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">02 · מה מביאים לפליקס</span>
+      <h2>שירותים</h2>
+      <p>לפי מה שלקוחות כתבו בביקורות ובעמוד העסק בגוגל.</p>
+    </div>
+    <ul class="services">
+      <li class="svc">החלפת עקבים</li>
+      <li class="svc">תיקון והדבקת סוליות</li>
+      <li class="svc">תיקון מגפיים</li>
+      <li class="svc">תיקון ותפירת חגורות</li>
+      <li class="svc">ניקוי נעלי עור</li>
+    </ul>
+    <p class="svc-note">מחירון לא מפורסם – הכי פשוט להתקשר ולשאול.</p>
+  </div>
+</section>
+
+<svg class="stitch" viewBox="0 0 1200 14" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="7" x2="1200" y2="7" stroke="currentColor" stroke-width="2" stroke-dasharray="14 9"/></svg>
+
+<section class="sec" id="shop">
+  <div class="wrap shop-wrap">
+    <div class="shop">
+      <figure class="a"><img src="img/workshop.jpg" alt="הסדנה" width="1400" height="788" loading="lazy"><figcaption>הסדנה</figcaption></figure>
+      <figure class="b"><img src="img/sewing-machine.jpg" alt="מכונת התפירה בסדנה" width="787" height="1400" loading="lazy"><figcaption>מכונת התפירה בסדנה</figcaption></figure>
+      <figure class="c"><img src="img/accessories.jpg" alt="שרוכים, רפידות וחגורות" width="1050" height="1400" loading="lazy"><figcaption>שרוכים, רפידות וחגורות</figcaption></figure>
+    </div>
+    <div class="shop-text">
+      <div class="sec-head" style="margin-bottom:18px">
+        <span class="no">03 · הסדנה</span>
+        <h2>חניתה 64</h2>
+      </div>
+      <p class="big">סנדלר בחיפה – תיקון נעליים, מגפיים, חגורות.</p>
+      <figure style="margin:22px 0 0">
+        <blockquote style="margin:0;font-size:18px">“פליקס מקצועי מאוד ואדיב מאוד נעים וסובלני, ואוהב להסביר כי המקצוע שלו והנעליים שלנו חשובות לו וזה מקסים לראות!”</blockquote>
+        <figcaption class="cite"><b><bdi>lia o.</bdi></b><span>· Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec bench" id="words">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">04 · מהביקורות</span>
+      <h2>מה כותבים על פליקס</h2>
+      <p>דירוג 4.9 מתוך 60 ביקורות בגוגל מפות. ציטוטים מילה במילה.</p>
+    </div>
+    <div class="tickets">
+      <figure class="ticket"><span class="num">ביקורת 1</span>
+        <blockquote>“באתי עם חגורת בד עם מנגנון מסובך ותקוע  שפליקס לא הכיר. תוך כמה דקות של צחוקים ונסיונות למד את הדגם, הבין מה לעשות וסידר הכל ותפר מה שצריך. מקצועי וחברותי”</blockquote>
+        <footer><b><bdi>Guy S.</bdi></b><span>· Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></footer>
+      </figure>
+      <figure class="ticket"><span class="num">ביקורת 2</span>
+        <blockquote>“שירות מקצועי ואווירה טובה ונעימה . ומחירים הוגנים”</blockquote>
+        <footer><b><bdi>Barak K.</bdi></b><span>· Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">למקור</a></footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <div class="sec-head">
+        <span class="no">05 · שעות והגעה</span>
+        <h2>מביאים את הנעליים</h2>
+      </div>
+      <p class="addr">חניתה 64, חיפה</p>
+      <a class="phone" href="tel:+972547489822">054-748-9822</a>
+      <div><span class="status" id="status" hidden><i class="led" aria-hidden="true"></i><span id="status-text"></span></span></div>
+      <table class="hours" aria-label="שעות פתיחה">
+        <tbody>
+          <tr data-days="0,1,2,3,4"><th scope="row">א׳–ה׳</th><td>9:00–17:00</td></tr>
+          <tr data-days="5"><th scope="row">ו׳</th><td>9:00–13:00</td></tr>
+          <tr data-days="6"><th scope="row">שבת</th><td class="closed">סגור</td></tr>
+        </tbody>
+      </table>
+      <div class="go">
+        <a class="btn btn-cognac" href="tel:+972547489822">התקשרו</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">Google Maps</a>
+        <a class="btn btn-line" href="https://waze.com/ul?q=%D7%97%D7%A0%D7%99%D7%AA%D7%94%2064%2C%20%D7%97%D7%99%D7%A4%D7%94&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+      </div>
+      <p class="src-note">השעות לפי עמוד העסק בגוגל מפות – כדאי לוודא בטלפון לפני שמגיעים. העסק מופיע גם ב<a href="https://www.d.co.il/80164054/36330/" target="_blank" rel="noopener">דפי זהב</a>.</p>
+    </div>
+    <figure>
+      <img src="img/storefront.jpg" alt="חזית הסנדלריה" width="1400" height="788" loading="lazy">
+      <figcaption>חזית הסנדלריה</figcaption>
+    </figure>
+  </div>
+</section>
 </main>
-<footer><div class="wrap">
-  <p><strong>הערת דמו:</strong> זוהי סקיצה ראשונית שהוכנה לצורך המחשה בלבד, ללא דומיין פעיל וללא איסוף נתונים. האתר אינו רשמי ואינו מופעל על ידי סנדלריה פליקס.</p>
-  <p>המידע נאסף ממקורות ציבוריים בתאריך 18.12.2026. ביקורות מובאות כלשונן, עם קישור למקור. תמונות לא הוטמעו.</p>
-  <p>מקורות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">גוגל מפות</a> · <a href="https://www.d.co.il/80164054/36330/" target="_blank" rel="noopener">דפי זהב</a> · <a href="https://easy.co.il/page/24725606" target="_blank" rel="noopener">איזי</a></p>
-</div></footer>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>תמונות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%A1%D7%A0%D7%93%D7%9C%D7%A8%D7%99%D7%94+%D7%A4%D7%9C%D7%99%D7%A7%D7%A1+%D7%97%D7%A0%D7%99%D7%AA%D7%94+64+%D7%97%D7%99%D7%A4%D7%94" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a></p>
+    <p>סקיצה לא רשמית של אתר לסנדלריה פליקס, המבוססת על מידע ציבורי שנאסף ב-18.12.2026. אינה האתר הרשמי של העסק.</p>
+    <p>סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="פעולות מהירות">
+  <a class="btn btn-dark" href="tel:+972547489822">התקשרו</a>
+  <a class="btn btn-green" href="https://waze.com/ul?q=%D7%97%D7%A0%D7%99%D7%AA%D7%94%2064%2C%20%D7%97%D7%99%D7%A4%D7%94&amp;navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a>
+</nav>
+
 <script>
-(function () {
-  var d = new Date().getDay(); // 0 = ראשון
-  var rows = document.querySelectorAll('#hours tr[data-days]');
-  for (var i = 0; i < rows.length; i++) {
-    var days = rows[i].getAttribute('data-days').split(',');
-    if (days.indexOf(String(d)) !== -1) rows[i].className = 'today';
-  }
+(function(){
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Jerusalem',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+    var o={};parts.forEach(function(p){o[p.type]=p.value;});
+    var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday);
+    var m=parseInt(o.hour,10)%24*60+parseInt(o.minute,10);
+    if(day<0||isNaN(m))return;
+    var close=day<=4?17*60:(day===5?13*60:0);
+    var open=close>0&&m>=540&&m<close;
+    var rows=document.querySelectorAll('.hours tr');
+    for(var i=0;i<rows.length;i++){
+      if((','+rows[i].getAttribute('data-days')+',').indexOf(','+day+',')>-1)rows[i].className='today';
+    }
+    var s=document.getElementById('status'),t=document.getElementById('status-text');
+    if(open){s.className='status open';t.textContent='פתוח עכשיו · עד '+(close/60)+':00';}
+    else if(close>0&&m<540){t.textContent='סגור כרגע · נפתח היום ב-9:00';}
+    else{t.textContent='סגור כרגע';}
+    s.hidden=false;
+  }catch(e){}
 })();
 </script>
 </body>

@@ -4,132 +4,355 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>חומוס יעקב – סקיצת אתר (דמו)</title>
+<title>חומוס יעקב · ירושלים 5, עפולה</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Rubik:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg: #f7f2e7; --ink: #24201a; --accent: #5c6a2e; --accent2: #b8925a;
-  --line: #d5d0c6;
-  --soft: #ede3d0;
-  --dash: #ada89f;
+:root{
+  --bg:#f5efe2;
+  --paper:#fbf8f1;
+  --ink:#231e17;
+  --ink-soft:#4a4036;
+  --olive:#4f5b24;
+  --olive-dark:#3a431a;
+  --paprika:#9c4126;
+  --tahini:#e8dcc0;
+  --tahini-line:#cdb98f;
+  --wood:#7a4f2c;
+  --tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23efe4cc'/%3E%3Cpath d='M24 5c5 7 5 12 0 19c-5-7-5-12 0-19zM24 43c-5-7-5-12 0-19c5 7 5 12 0 19zM5 24c7-5 12-5 19 0c-7 5-12 5-19 0zM43 24c-7 5-12 5-19 0c7-5 12-5 19 0z' fill='%234f5b24'/%3E%3Ccircle cx='24' cy='24' r='3.2' fill='%239c4126'/%3E%3Cpath d='M0 7a7 7 0 0 0 7-7H0zM48 7a7 7 0 0 1-7-7h7zM0 41a7 7 0 0 1 7 7H0zM48 41a7 7 0 0 0-7 7h7z' fill='%23b07a4a'/%3E%3Cpath d='M.5 .5h47v47H.5z' fill='none' stroke='%23d8c59c'/%3E%3C/svg%3E");
 }
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.7 "Assistant", system-ui, sans-serif; }
-h1, h2, h3 { font-family: "Rubik", serif; line-height: 1.2; margin: 0 0 .5em; font-weight: 700; }
-a { color: var(--accent); text-underline-offset: 3px; }
-.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-.demo-bar { position: sticky; top: 0; z-index: 10; background: var(--ink); color: var(--bg); font-size: .875rem; text-align: center; padding: 8px 16px; }
-header.top { border-bottom: 1px solid var(--line); }
-header.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 14px; flex-wrap: wrap; }
-.brand { font-family: "Rubik", serif; font-weight: 700; font-size: 1.15rem; }
-nav a { color: var(--ink); text-decoration: none; margin-inline-start: 16px; font-size: .95rem; }
-nav a:hover { color: var(--accent); }
-.hero { padding: 64px 0 48px; }
-.kicker { color: var(--accent); font-weight: 700; letter-spacing: .02em; margin: 0 0 10px; }
-.hero h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); max-width: 18ch; }
-.hero .lead { font-size: 1.2rem; max-width: 46ch; margin: 0 0 24px; }
-.rating { margin: 0 0 28px; }
-.rating strong { color: var(--accent); font-size: 1.3rem; }
-.muted { opacity: .7; font-size: .9em; }
-.ctas { display: flex; flex-wrap: wrap; gap: 10px; }
-.btn { display: inline-block; padding: 12px 20px; border: 1.5px solid var(--ink); border-radius: 6px; color: var(--ink); text-decoration: none; font-weight: 500; min-height: 48px; }
-.btn:hover { background: var(--soft); }
-.btn-main { background: var(--accent); border-color: var(--accent); color: #fff; }
-.btn-main:hover { background: var(--ink); border-color: var(--ink); }
-section { padding: 48px 0; border-top: 1px solid var(--line); }
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-ul.services { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
-ul.services li { background: var(--soft); border-inline-start: 3px solid var(--accent); padding: 12px 14px; border-radius: 4px; }
-.note { font-size: .9rem; opacity: .75; margin-top: 14px; }
-.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-.quote { margin: 0; background: #fffdf9; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
-.quote blockquote { margin: 0 0 12px; font-size: 1.05rem; }
-.quote figcaption { font-size: .85rem; opacity: .8; }
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.ph { aspect-ratio: 4/3; border: 2px dashed var(--dash); border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 14px; background: var(--soft); }
-.ph span { font-weight: 700; margin-bottom: 6px; }
-.ph small { font-size: .8rem; opacity: .75; line-height: 1.5; }
-table.hours { width: 100%; border-collapse: collapse; }
-table.hours th, table.hours td { text-align: start; padding: 10px 6px; border-bottom: 1px solid var(--line); }
-table.hours tr.today { background: var(--soft); font-weight: 700; }
-table.hours tr.today th::after { content: " · היום"; color: var(--accent); font-weight: 500; }
-ul.links { list-style: none; padding: 0; margin: 0; }
-ul.links li { padding: 8px 0; border-bottom: 1px solid var(--line); }
-footer { background: var(--ink); color: var(--bg); padding: 36px 0 48px; font-size: .9rem; }
-footer a { color: var(--bg); }
-footer h3 { font-size: 1rem; }
-footer ul { padding-inline-start: 18px; margin: 8px 0 0; }
-footer li { word-break: break-all; }
-@media (max-width: 760px) {
-  .grid2 { grid-template-columns: 1fr; gap: 28px; }
-  .gallery { grid-template-columns: 1fr; }
-  nav { display: none; }
-  .hero { padding: 40px 0 32px; }
-  .btn { flex: 1 1 100%; text-align: center; }
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Assistant",Arial,sans-serif;font-size:1.0625rem;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--paprika);outline-offset:3px}
+h1,h2,h3{font-family:"Rubik",Arial,sans-serif;line-height:1.15;margin:0}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+
+.demo{background:var(--olive-dark);color:#f5efe2;font-size:.875rem;text-align:center;padding:7px 14px;line-height:1.45}
+
+.tiles{height:24px;background:var(--tile) 0 0/24px 24px repeat-x;border-block:2px solid var(--wood)}
+
+.top{padding:28px 0 8px}
+.sign{display:flex;flex-direction:column;gap:6px}
+.kosher{display:inline-block;align-self:flex-start;font-family:"Rubik",sans-serif;font-weight:500;font-size:.9rem;color:var(--olive);border:1.5px solid var(--olive);border-radius:3px;padding:2px 10px;letter-spacing:.02em}
+.sign h1{font-weight:900;font-size:clamp(3rem,14vw,6.2rem);letter-spacing:-.01em;color:var(--ink)}
+.sign h1 span{color:var(--paprika)}
+.street{font-family:"Rubik",sans-serif;font-weight:500;font-size:1.05rem;color:var(--ink-soft)}
+.bio{font-size:1.25rem;margin:10px 0 0;max-width:30ch}
+.bio b{font-weight:700;color:var(--olive)}
+
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:.98rem}
+.status i{width:10px;height:10px;border-radius:50%;background:#8a8272;display:inline-block}
+.status.open i{background:var(--olive)}
+.status.closed i{background:var(--paprika)}
+
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:4px;font-family:"Rubik",sans-serif;font-weight:700;font-size:1.05rem;text-decoration:none;white-space:nowrap;border:2px solid var(--ink);color:var(--ink);background:var(--paper)}
+.btn.wolt{background:var(--paprika);border-color:var(--paprika);color:#fff}
+.btn.wolt:hover{background:#86351e;border-color:#86351e}
+.btn:hover{background:var(--tahini)}
+.btn svg{width:20px;height:20px;flex:none}
+
+.hero-photo{margin:26px -20px 0;position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-photo figcaption{position:absolute;bottom:10px;inset-inline-start:10px;background:var(--paper);font-size:.82rem;padding:2px 10px;border-radius:2px;color:var(--ink-soft)}
+
+section{padding:56px 0}
+.kicker{font-family:"Rubik",sans-serif;font-weight:500;font-size:.9rem;color:var(--paprika);letter-spacing:.04em;margin:0 0 6px}
+h2{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:700}
+
+.board-wrap{display:grid;gap:28px;margin-top:26px}
+.board{background:var(--paper);border:10px solid var(--wood);border-radius:3px;padding:22px 18px 18px;position:relative}
+.board h3{font-size:1.15rem;font-weight:700;text-align:center;color:var(--olive);border-bottom:2px solid var(--tahini-line);padding-bottom:10px;margin-bottom:6px}
+.menu{list-style:none;margin:0;padding:0}
+.menu li{display:flex;align-items:baseline;gap:8px;padding:12px 0}
+.menu .dish{font-family:"Rubik",sans-serif;font-weight:500;font-size:1.15rem;white-space:nowrap}
+.menu .dots{flex:1;border-bottom:2px dotted var(--tahini-line);transform:translateY(-5px);min-width:16px}
+.menu .tag{font-size:.88rem;color:var(--ink-soft);white-space:nowrap}
+.menu .tag a{color:var(--paprika);font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px;display:inline-block;padding:10px 0;margin:-10px 0}
+.board .more{margin:14px 0 0;padding-top:14px;border-top:2px solid var(--tahini-line);font-size:.98rem;color:var(--ink-soft)}
+.board .btn{width:100%;margin-top:12px}
+.board-photo{margin:0}
+.board-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.board-photo figcaption{font-size:.9rem;color:var(--ink-soft);margin-top:8px}
+
+.modes{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.modes li{border:1.5px solid var(--ink);border-radius:999px;padding:4px 14px;font-weight:600;font-size:.95rem;background:var(--paper)}
+
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:26px}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:3px;background:var(--tahini)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .wide{grid-column:span 2}
+.mosaic .wide img{aspect-ratio:16/10}
+.mosaic .sq img,.mosaic .tall img{aspect-ratio:1/1}
+.mosaic figure:nth-child(5){grid-column:span 2}
+.mosaic figure:nth-child(5) img{aspect-ratio:4/3}
+.mosaic figcaption{position:absolute;bottom:0;inset-inline-start:0;background:var(--paper);font-size:.82rem;padding:2px 8px;border-start-end-radius:3px;color:var(--ink)}
+.credit{font-size:.9rem;color:var(--ink-soft);margin-top:12px}
+.credit a{color:var(--olive);font-weight:600}
+
+.tickets{display:grid;gap:18px;margin-top:26px}
+.ticket{background:var(--paper);border:1.5px solid var(--tahini-line);border-top:4px solid var(--olive);padding:20px 20px 16px;position:relative;margin:0}
+.ticket::before{content:"";position:absolute;inset-inline:16px;top:50px;border-top:1.5px dashed var(--tahini-line)}
+.ticket .no{font-family:"Rubik",sans-serif;font-size:.8rem;color:var(--ink-soft);display:flex;justify-content:space-between;height:30px;margin-bottom:12px}
+.ticket blockquote{margin:0;font-size:1.15rem;line-height:1.6}
+.ticket footer{margin-top:14px;font-size:.9rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.ticket footer strong{color:var(--ink);font-weight:700}
+.ticket footer a{color:var(--olive);font-weight:700;display:inline-block;padding:12px 0;margin:-12px 0}
+.rating-note{margin-top:20px;font-size:.98rem;color:var(--ink-soft)}
+
+.visit{background:var(--paper);border-block:2px solid var(--tahini-line)}
+.visit-grid{display:grid;gap:30px;margin-top:26px}
+.hours-sign{background:var(--bg);border:3px solid var(--ink);border-radius:6px;padding:16px 18px 10px;position:relative;margin-top:22px;max-width:440px}
+.hours-sign::before,.hours-sign::after{content:"";position:absolute;top:-24px;width:2px;height:22px;background:var(--wood)}
+.hours-sign::before{right:22%}
+.hours-sign::after{left:22%}
+.hours-sign h3{font-size:1.35rem;font-weight:900;text-align:center;letter-spacing:.06em;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:10px 6px;border-bottom:1px dotted var(--tahini-line);font-size:1.1rem}
+.hours li:last-child{border-bottom:0}
+.hours .d{font-weight:700;font-family:"Rubik",sans-serif}
+.hours .t{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.hours li.today{background:var(--tahini);border-radius:3px}
+.hours li.today .d::after{content:" · היום";font-weight:500;color:var(--paprika);font-size:.9rem}
+.hours-src{font-size:.85rem;color:var(--ink-soft);margin-top:10px}
+.addr{font-family:"Rubik",sans-serif;font-weight:700;font-size:1.6rem;margin:0 0 4px}
+.contact-list{display:grid;gap:10px;margin-top:18px}
+.contact-list .btn{justify-content:flex-start}
+.store img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.store figcaption{font-size:.9rem;color:var(--ink-soft);margin-top:8px}
+
+.foot{padding:34px 0 110px;font-size:.92rem;color:var(--ink-soft)}
+.foot p{margin:4px 0}
+.foot .name{font-family:"Rubik",sans-serif;font-weight:700;color:var(--ink);font-size:1.1rem}
+
+.dock{position:fixed;bottom:0;inset-inline:0;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--paper);border-top:2px solid var(--wood);z-index:5}
+.dock .btn{flex:1;min-height:50px;padding:0 10px;font-size:1rem}
+
+@media (max-width:380px){.menu .dish{white-space:normal;font-size:1.05rem}.board{padding:18px 12px 14px;border-width:8px}}
+@media (min-width:700px){
+  .tickets{grid-template-columns:1fr 1fr}
+  .mosaic{grid-template-columns:repeat(4,1fr);grid-auto-rows:260px}
+  .mosaic figure:nth-child(5){grid-column:auto}
+  .mosaic .wide{grid-column:span 2}
+  .mosaic .pano{grid-column:1/-1}
+  .mosaic .tall{grid-row:span 2}
+  .mosaic img,.mosaic .sq img,.mosaic .tall img,.mosaic .wide img,.mosaic figure:nth-child(5) img{aspect-ratio:auto;height:100%}
+  .contact-list{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  .wrap{padding:0 36px}
+  .top{padding:44px 0 56px}
+  .sign h1{font-size:5.2rem;white-space:nowrap}
+  .top .wrap{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:center}
+  .hero-photo{margin:0}
+  .hero-photo img{aspect-ratio:1/1;border-radius:3px}
+  .board-wrap{grid-template-columns:6fr 5fr;align-items:start;gap:40px}
+  .visit-grid{grid-template-columns:1fr 1fr 0.8fr;gap:40px;align-items:start}
+  .tickets{grid-template-columns:repeat(4,1fr)}
+  .ticket:nth-child(even){margin-top:28px}
+  .dock{display:none}
+  .foot{padding-bottom:40px}
+  section{padding:80px 0}
 }
 </style>
 </head>
 <body>
-<div class="demo-bar" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
-<header class="top"><div class="wrap">
-  <div class="brand">חומוס יעקב</div>
-  <nav aria-label="ניווט"><a href="#services">מה עושים כאן</a><a href="#reviews">ביקורות</a><a href="#visit">שעות וכתובת</a></nav>
-</div></header>
-<main>
-<div class="hero"><div class="wrap">
-  <p class="kicker">חומוסייה כשרה · עפולה</p>
-  <h1>חומוס יעקב</h1>
-  <p class="lead">חומוס טרי וממכר · כשרה למהדרין</p>
-  <p class="rating"><strong>4.5</strong> מתוך 5 · 588 ביקורות בגוגל <span class="muted">(נבדק 18.12.2026)</span></p>
-  <div class="ctas"><a class="btn btn-main" href="tel:049975105">התקשרו 04-997-5105</a><a class="btn" href="https://wolt.com/he/isr/afula-emek-yizrael-area/restaurant/hummos-yakov-afula" target="_blank" rel="noopener">הזמנה ב-Wolt</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">ניווט בגוגל מפות</a><a class="btn" href="https://waze.com/ul?q=%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%205%2C%20%D7%A2%D7%A4%D7%95%D7%9C%D7%94&amp;navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a></div>
-</div></div>
 
-<section id="services"><div class="wrap">
-  <h2>מה עושים כאן</h2>
-  <ul class="services"><li>חומוס גרגירים</li><li>חומוס שקשוקה</li><li>פלאפל</li><li>ישיבה במקום, איסוף ומשלוח</li></ul>
-  <p class="note">הרשימה מבוססת על מידע ציבורי (גוגל, ביקורות, רשתות). אינה מחירון ואינה רשימה סופית.</p>
-</div></section>
+<div class="demo" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
+<div class="tiles" aria-hidden="true"></div>
 
-<section id="reviews"><div class="wrap">
-  <h2>מה אומרים הלקוחות</h2>
-  <div class="quotes"><figure class="quote"><blockquote dir="auto">"אוכל חם וטרי, פיתות מעולות ולא קמחיות, שירות אדיב ונעים. ממליץ בחום"</blockquote><figcaption>Eitan F. · Google Maps · לפני שבוע · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"מקום מצוין לחומוס חם על הבוקר. טרי טעים ובשפע. פיתה מצוינת."</blockquote><figcaption>srulik b. · Google Maps · לפני שבועיים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"חומוס טעים וטרי, פיתות טעימות ופלאפל טעים, הכל טרי ונעים, מומלץ"</blockquote><figcaption>צביקה ה. · Google Maps · לפני שבוע · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"אחת ממנות החומוס הכי טעימות שאכלתי"</blockquote><figcaption>Shalom M. · Google Maps · לפני שבועיים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></figcaption></figure></div>
-</div></section>
-
-<section id="gallery"><div class="wrap">
-  <h2>גלריה</h2>
-  <div class="gallery"><div class="ph"><span>חומוס גרגירים</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>חומוס שקשוקה</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>המקום</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div></div>
-</div></section>
-
-<section id="visit"><div class="wrap grid2">
-  <div>
-    <h2>שעות פתיחה</h2>
-    <table class="hours" id="hours"><tr data-days="0,1,2,3,4"><th>א׳–ה׳</th><td>9:00–17:00</td></tr><tr data-days="5"><th>ו׳</th><td>9:00–14:30</td></tr><tr data-days="6"><th>שבת</th><td>סגור</td></tr></table>
-    <p class="note">שעות לפי גוגל מפות (18.12.2026). מומלץ לוודא טלפונית.</p>
+<header class="top">
+  <div class="wrap">
+    <div class="sign">
+      <span class="kosher">כשרה למהדרין</span>
+      <h1>חומוס <span>יעקב</span></h1>
+      <div class="street">ירושלים 5, עפולה</div>
+      <p class="bio">חומוס <b>טרי וממכר</b>. לשבת במקום, לאסוף או להזמין משלוח.</p>
+      <div class="status" id="status" aria-live="polite"><i></i><span>שעות פתיחה בהמשך העמוד</span></div>
+      <div class="cta">
+        <a class="btn wolt" href="https://wolt.com/he/isr/afula-emek-yizrael-area/restaurant/hummos-yakov-afula" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18l-2 12H5z"/><path d="M8 6a4 4 0 0 1 8 0"/></svg>
+          להזמנה ב-Wolt</a>
+        <a class="btn" href="tel:+97249975105">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+          04-997-5105</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/spread.jpg" width="1400" height="1018" alt="מגשי חומוס עם תוספות שונות" fetchpriority="high">
+      <figcaption>מגשי חומוס עם תוספות שונות</figcaption>
+    </figure>
   </div>
-  <div>
-    <h2>כתובת וקישורים</h2>
-    <p>ירושלים 5, עפולה</p>
-    <p><a href="tel:049975105">04-997-5105</a></p>
-    <ul class="links"><li><a href="https://www.facebook.com/humusyaakov/" target="_blank" rel="noopener">פייסבוק</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">גוגל מפות וביקורות</a></li><li><a href="https://wolt.com/he/isr/afula-emek-yizrael-area/restaurant/hummos-yakov-afula" target="_blank" rel="noopener">Wolt</a></li></ul>
+</header>
+
+<div class="tiles" aria-hidden="true"></div>
+
+<section id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <p class="kicker">מה יש על הקיר</p>
+    <h2 id="menu-h">התפריט</h2>
+    <div class="board-wrap">
+      <div class="board">
+        <h3>חומוס · פלאפל</h3>
+        <ul class="menu">
+          <li><span class="dish">חומוס גרגירים</span><span class="dots"></span><span class="tag">מנה פופולרית</span></li>
+          <li><span class="dish">חומוס שקשוקה</span><span class="dots"></span><span class="tag">מנה פופולרית</span></li>
+          <li><span class="dish">חומוס עם בשר</span><span class="dots"></span><span class="tag"><a href="#p-meat">בתמונה</a></span></li>
+          <li><span class="dish">חומוס עם בשר טחון</span><span class="dots"></span><span class="tag"><a href="#p-ground">בתמונה</a></span></li>
+          <li><span class="dish">חומוס עם ביצה וגרגירים</span><span class="dots"></span><span class="tag"><a href="#p-egg">בתמונה</a></span></li>
+          <li><span class="dish">פלאפל</span><span class="dots"></span><span class="tag"><a href="#reviews">בביקורות</a></span></li>
+        </ul>
+        <p class="more">התפריט המלא והמחירים מתעדכנים ב-Wolt.</p>
+        <a class="btn wolt" href="https://wolt.com/he/isr/afula-emek-yizrael-area/restaurant/hummos-yakov-afula" target="_blank" rel="noopener">לתפריט המלא ב-Wolt</a>
+      </div>
+      <figure class="board-photo">
+        <img src="img/counter.jpg" width="1400" height="1050" alt="הדלפק והתפריט על הקיר" loading="lazy">
+        <figcaption>הדלפק והתפריט על הקיר</figcaption>
+      </figure>
+    </div>
+    <ul class="modes" aria-label="אפשרויות">
+      <li>ישיבה במקום</li><li>איסוף</li><li>משלוח</li>
+    </ul>
   </div>
-</div></section>
-</main>
-<footer><div class="wrap">
-  <p><strong>הערת דמו:</strong> זוהי סקיצה ראשונית שהוכנה לצורך המחשה בלבד, ללא דומיין פעיל וללא איסוף נתונים. האתר אינו רשמי ואינו מופעל על ידי חומוס יעקב.</p>
-  <p>המידע נאסף ממקורות ציבוריים בתאריך 18.12.2026. ביקורות מובאות כלשונן, עם קישור למקור. תמונות לא הוטמעו.</p>
-  <p>מקורות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">גוגל מפות</a> · <a href="https://www.facebook.com/humusyaakov/" target="_blank" rel="noopener">פייסבוק</a> · <a href="https://wolt.com/he/isr/afula-emek-yizrael-area/restaurant/hummos-yakov-afula" target="_blank" rel="noopener">Wolt</a> · <a href="https://www.d.co.il/80282853/30457/" target="_blank" rel="noopener">דפי זהב</a></p>
-</div></footer>
+</section>
+
+<section id="table" aria-labelledby="table-h" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">מהשולחן</p>
+    <h2 id="table-h">ככה זה מגיע</h2>
+    <div class="mosaic">
+      <figure class="wide"><img src="img/table.jpg" width="1400" height="1050" alt="חומוס, פיתות וחמוצים על השולחן" loading="lazy"><figcaption>חומוס, פיתות וחמוצים</figcaption></figure>
+      <figure class="tall" id="p-ground"><img src="img/hummus-ground.jpg" width="787" height="1400" alt="חומוס עם בשר טחון" loading="lazy"><figcaption>חומוס עם בשר טחון</figcaption></figure>
+      <figure class="sq" id="p-meat"><img src="img/hummus-meat.jpg" width="1163" height="1163" alt="חומוס עם בשר" loading="lazy"><figcaption>חומוס עם בשר</figcaption></figure>
+      <figure class="wide" id="p-egg"><img src="img/hummus-egg.jpg" width="1400" height="787" alt="חומוס עם ביצה וגרגירים" loading="lazy"><figcaption>חומוס עם ביצה וגרגירים</figcaption></figure>
+      <figure class="sq"><img src="img/mezze.jpg" width="1080" height="810" alt="חומוס, סלט, חמוצים ופיתות" loading="lazy"><figcaption>חומוס, סלט, חמוצים ופיתות</figcaption></figure>
+      <figure class="wide pano"><img src="img/seating.jpg" width="1400" height="1050" alt="פינת הישיבה" loading="lazy"><figcaption>פינת הישיבה</figcaption></figure>
+    </div>
+    <p class="credit">תמונות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a></p>
+  </div>
+</section>
+
+<div class="tiles" aria-hidden="true"></div>
+
+<section id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <p class="kicker">מה כותבים אחרי הארוחה</p>
+    <h2 id="rev-h">מהביקורות בגוגל</h2>
+    <div class="tickets">
+      <figure class="ticket">
+        <div class="no"><span>ביקורת</span><span>לפני שבוע</span></div>
+        <blockquote>אוכל חם וטרי, פיתות מעולות ולא קמחיות, שירות אדיב ונעים. ממליץ בחום</blockquote>
+        <footer><strong>Eitan F.</strong><span>Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></footer>
+      </figure>
+      <figure class="ticket">
+        <div class="no"><span>ביקורת</span><span>לפני שבועיים</span></div>
+        <blockquote>מקום מצוין לחומוס חם על הבוקר. טרי טעים ובשפע. פיתה מצוינת.</blockquote>
+        <footer><strong>srulik b.</strong><span>Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></footer>
+      </figure>
+      <figure class="ticket">
+        <div class="no"><span>ביקורת</span><span>לפני שבוע</span></div>
+        <blockquote>חומוס טעים וטרי, פיתות טעימות ופלאפל טעים, הכל טרי ונעים, מומלץ</blockquote>
+        <footer><strong>צביקה ה.</strong><span>Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></footer>
+      </figure>
+      <figure class="ticket">
+        <div class="no"><span>ביקורת</span><span>לפני שבועיים</span></div>
+        <blockquote>אחת ממנות החומוס הכי טעימות שאכלתי</blockquote>
+        <footer><strong>Shalom M.</strong><span>Google Maps</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור</a></footer>
+      </figure>
+    </div>
+    <p class="rating-note">דירוג בגוגל מפות: 4.5 מתוך 588 ביקורות (נבדק 18.12.2026).</p>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <p class="kicker">איך מגיעים</p>
+    <h2 id="visit-h">בואו לשבת</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="addr">ירושלים 5, עפולה</p>
+        <p style="margin:0;color:var(--ink-soft)">ישיבה במקום, איסוף ומשלוח</p>
+        <div class="contact-list">
+          <a class="btn" href="https://waze.com/ul?q=%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%205%2C%20%D7%A2%D7%A4%D7%95%D7%9C%D7%94&amp;navigate=yes" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            ניווט ב-Waze</a>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+            בגוגל מפות</a>
+          <a class="btn" href="tel:+97249975105">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+            04-997-5105</a>
+          <a class="btn" href="https://www.facebook.com/humusyaakov/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
+            בפייסבוק</a>
+        </div>
+      </div>
+      <div>
+        <div class="hours-sign">
+          <h3>שעות פתיחה</h3>
+          <ul class="hours" id="hours">
+            <li data-days="0,1,2,3,4"><span class="d">א׳–ה׳</span><span class="t">9:00–17:00</span></li>
+            <li data-days="5"><span class="d">ו׳</span><span class="t">9:00–14:30</span></li>
+            <li data-days="6"><span class="d">שבת</span><span class="t" style="direction:rtl">סגור</span></li>
+          </ul>
+        </div>
+        <p class="hours-src">לפי עמוד העסק בגוגל מפות, נבדק 18.12.2026. כדאי לוודא בטלפון לפני שמגיעים.</p>
+      </div>
+      <figure class="store" style="margin:0">
+        <img src="img/storefront.jpg" width="1050" height="1400" alt="חזית החומוסייה ברחוב ירושלים 5" loading="lazy">
+        <figcaption>החזית ברחוב ירושלים 5</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="tiles" aria-hidden="true"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="name">חומוס יעקב · עפולה</p>
+    <p>סקיצה לא רשמית, שנבנתה ממידע ציבורי שנאסף ב-18.12.2026 (גוגל מפות, פייסבוק ו-Wolt).</p>
+    <p>סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="פעולות מהירות">
+  <a class="btn wolt" href="https://wolt.com/he/isr/afula-emek-yizrael-area/restaurant/hummos-yakov-afula" target="_blank" rel="noopener">הזמנה ב-Wolt</a>
+  <a class="btn" href="tel:+97249975105">חיוג</a>
+  <a class="btn" href="https://waze.com/ul?q=%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%205%2C%20%D7%A2%D7%A4%D7%95%D7%9C%D7%94&amp;navigate=yes" target="_blank" rel="noopener">ניווט</a>
+</nav>
+
 <script>
-(function () {
-  var d = new Date().getDay(); // 0 = ראשון
-  var rows = document.querySelectorAll('#hours tr[data-days]');
-  for (var i = 0; i < rows.length; i++) {
-    var days = rows[i].getAttribute('data-days').split(',');
-    if (days.indexOf(String(d)) !== -1) rows[i].className = 'today';
+(function(){
+  var open={0:[540,1020],1:[540,1020],2:[540,1020],3:[540,1020],4:[540,1020],5:[540,870]};
+  var day,mins;
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Jerusalem',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+    var map={},i;
+    for(i=0;i<parts.length;i++){map[parts[i].type]=parts[i].value;}
+    day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(map.weekday);
+    mins=(parseInt(map.hour,10)%24)*60+parseInt(map.minute,10);
+  }catch(e){return;}
+  if(day<0)return;
+  var rows=document.querySelectorAll('#hours li');
+  for(var r=0;r<rows.length;r++){
+    if((','+rows[r].getAttribute('data-days')+',').indexOf(','+day+',')>-1)rows[r].className='today';
+  }
+  var el=document.getElementById('status'),txt=el.querySelector('span'),h=open[day];
+  if(h&&mins>=h[0]&&mins<h[1]){
+    el.className='status open';
+    txt.textContent='פתוח עכשיו · עד '+(day===5?'14:30':'17:00');
+  }else{
+    el.className='status closed';
+    var nd=day,label;
+    if(h&&mins<h[0]){label='היום';}
+    else{nd=(day+1)%7;if(nd===6)nd=0;label=(nd===(day+1)%7)?'מחר':'ביום ראשון';}
+    txt.textContent='סגור עכשיו · נפתח '+label+' ב-9:00';
   }
 })();
 </script>

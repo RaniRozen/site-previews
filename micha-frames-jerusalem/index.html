@@ -4,133 +4,374 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>מיכה מסגרות לתמונות – סקיצת אתר (דמו)</title>
+<title>מיכה מסגרות לתמונות · אבישי 2, ירושלים</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;700&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg: #faf8f4; --ink: #1e1e1e; --accent: #6b4f3a; --accent2: #9c8250;
-  --line: #d7d5d2;
-  --soft: #ebe5da;
-  --dash: #adaca9;
+:root{
+  --paper:#fcfbf8;
+  --wall:#f3efe8;
+  --ink:#1f1b16;
+  --muted:#5b5248;
+  --walnut:#5a3d2b;
+  --walnut-dk:#3b281c;
+  --walnut-lt:#7a563d;
+  --gold:#a88b52;
+  --gold-text:#75602f;
+  --rule:#ddd5c8;
+  --mat:#ffffff;
+  --mat-edge:#e4dccd;
+  --serif:"Frank Ruhl Libre","David Libre",Georgia,serif;
+  --sans:"Assistant",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 }
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.7 "Assistant", system-ui, sans-serif; }
-h1, h2, h3 { font-family: "Frank Ruhl Libre", serif; line-height: 1.2; margin: 0 0 .5em; font-weight: 700; }
-a { color: var(--accent); text-underline-offset: 3px; }
-.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-.demo-bar { position: sticky; top: 0; z-index: 10; background: var(--ink); color: var(--bg); font-size: .875rem; text-align: center; padding: 8px 16px; }
-header.top { border-bottom: 1px solid var(--line); }
-header.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 14px; flex-wrap: wrap; }
-.brand { font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 1.15rem; }
-nav a { color: var(--ink); text-decoration: none; margin-inline-start: 16px; font-size: .95rem; }
-nav a:hover { color: var(--accent); }
-.hero { padding: 64px 0 48px; }
-.kicker { color: var(--accent); font-weight: 700; letter-spacing: .02em; margin: 0 0 10px; }
-.hero h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); max-width: 18ch; }
-.hero .lead { font-size: 1.2rem; max-width: 46ch; margin: 0 0 24px; }
-.rating { margin: 0 0 28px; }
-.rating strong { color: var(--accent); font-size: 1.3rem; }
-.muted { opacity: .7; font-size: .9em; }
-.ctas { display: flex; flex-wrap: wrap; gap: 10px; }
-.btn { display: inline-block; padding: 12px 20px; border: 1.5px solid var(--ink); border-radius: 6px; color: var(--ink); text-decoration: none; font-weight: 500; min-height: 48px; }
-.btn:hover { background: var(--soft); }
-.btn-main { background: var(--accent); border-color: var(--accent); color: #fff; }
-.btn-main:hover { background: var(--ink); border-color: var(--ink); }
-section { padding: 48px 0; border-top: 1px solid var(--line); }
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-ul.services { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
-ul.services li { background: var(--soft); border-inline-start: 3px solid var(--accent); padding: 12px 14px; border-radius: 4px; }
-.note { font-size: .9rem; opacity: .75; margin-top: 14px; }
-.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-.quote { margin: 0; background: #fffdf9; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
-.quote blockquote { margin: 0 0 12px; font-size: 1.05rem; }
-.quote figcaption { font-size: .85rem; opacity: .8; }
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.ph { aspect-ratio: 4/3; border: 2px dashed var(--dash); border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 14px; background: var(--soft); }
-.ph span { font-weight: 700; margin-bottom: 6px; }
-.ph small { font-size: .8rem; opacity: .75; line-height: 1.5; }
-table.hours { width: 100%; border-collapse: collapse; }
-table.hours th, table.hours td { text-align: start; padding: 10px 6px; border-bottom: 1px solid var(--line); }
-table.hours tr.today { background: var(--soft); font-weight: 700; }
-table.hours tr.today th::after { content: " · היום"; color: var(--accent); font-weight: 500; }
-ul.links { list-style: none; padding: 0; margin: 0; }
-ul.links li { padding: 8px 0; border-bottom: 1px solid var(--line); }
-footer { background: var(--ink); color: var(--bg); padding: 36px 0 48px; font-size: .9rem; }
-footer a { color: var(--bg); }
-footer h3 { font-size: 1rem; }
-footer ul { padding-inline-start: 18px; margin: 8px 0 0; }
-footer li { word-break: break-all; }
-@media (max-width: 760px) {
-  .grid2 { grid-template-columns: 1fr; gap: 28px; }
-  .gallery { grid-template-columns: 1fr; }
-  nav { display: none; }
-  .hero { padding: 40px 0 32px; }
-  .btn { flex: 1 1 100%; text-align: center; }
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.7 var(--sans);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:var(--walnut);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--walnut);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.15;font-weight:700}
+p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.notice{background:var(--wall);border-bottom:1px solid var(--rule);color:var(--muted);font-size:.8125rem;line-height:1.5;text-align:center;padding:7px 16px}
+.notice b{font-weight:600;color:var(--ink)}
+
+.mast{border-bottom:1px solid var(--ink);background:var(--paper)}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.mark{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink);min-height:48px;align-items:center}
+.mark-name{font-family:var(--serif);font-weight:700;font-size:1.1875rem;letter-spacing:.01em}
+.mark-sub{font-size:.8125rem;color:var(--muted);display:none}
+.mast nav{display:none}
+.mast nav a{color:var(--ink);text-decoration:none;font-size:.9375rem;padding:0 4px;min-height:48px;display:inline-flex;align-items:center}
+.mast nav a:hover{text-decoration:underline}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;font:600 1rem/1 var(--sans);text-decoration:none;border:1px solid var(--walnut-dk);border-radius:2px;white-space:nowrap}
+.btn-solid{background:var(--walnut);color:#fff}
+.btn-solid:hover{background:var(--walnut-dk)}
+.btn-line{background:#fff;color:var(--walnut-dk)}
+.btn-line:hover{background:var(--wall)}
+.btn svg{width:18px;height:18px;flex:none}
+
+.room-tag{display:flex;align-items:center;gap:12px;font-size:.8125rem;letter-spacing:.06em;color:var(--gold-text);font-weight:600;margin-bottom:18px}
+.room-tag::after{content:"";flex:1;height:1px;background:var(--rule)}
+.room-tag .num{font-family:var(--serif);font-size:1.0625rem;color:var(--walnut);letter-spacing:0}
+
+.frame{position:relative;background:var(--walnut);padding:14px;box-shadow:inset 0 0 0 1px var(--walnut-dk),inset 0 0 0 5px var(--walnut-lt),inset 0 0 0 6px var(--walnut-dk),0 1px 0 #cfc6b6,0 22px 30px -22px rgba(31,27,22,.55)}
+.frame .mat{background:var(--mat);padding:11%;box-shadow:inset 0 0 0 1px var(--mat-edge)}
+.frame .mat img{width:100%;height:auto;object-fit:cover;box-shadow:0 0 0 1px #d4c8b2,0 0 0 4px #f6f1e7,0 0 0 5px #ddd2bf}
+.frame.gold{background:var(--gold);padding:10px;box-shadow:inset 0 0 0 1px #806a3b,inset 0 0 0 4px #c2a874,inset 0 0 0 5px #806a3b,0 1px 0 #cfc6b6,0 22px 30px -22px rgba(31,27,22,.55)}
+.frame.gold .mat{background:#f4efe4;padding:8%}
+
+.label{background:#fff;border:1px solid var(--rule);padding:14px 18px 4px;font-size:.9375rem;line-height:1.55;max-width:320px}
+.label .t{font-family:var(--serif);font-weight:700;font-size:1.0625rem;color:var(--ink)}
+.label .m{color:var(--muted);font-size:.8125rem}
+.label a{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem}
+
+.hero{padding:36px 0 56px;background:var(--wall);border-bottom:1px solid var(--rule)}
+.hero-grid{display:grid;gap:40px}
+.hero-copy .kicker{font-size:.875rem;color:var(--muted);margin-bottom:12px}
+.hero-copy h1{font-size:2.5rem;font-weight:900;margin-bottom:8px}
+.hero-copy .desc{font-family:var(--serif);font-size:1.25rem;color:var(--walnut);margin-bottom:30px}
+.headline-quote{border-top:1px solid var(--ink);padding-top:18px;margin:0 0 26px}
+.headline-quote blockquote{margin:0;font-family:var(--serif);font-size:1.625rem;line-height:1.35;font-weight:500}
+.headline-quote figcaption{margin-top:8px;font-size:.875rem;color:var(--muted)}
+.headline-quote figcaption a{display:inline-flex;align-items:center;min-height:44px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta .btn{flex:1 1 150px}
+.hang{position:relative;padding-top:28px}
+.hang::before{content:"";position:absolute;top:0;right:50%;width:1px;height:32px;background:#9f9384}
+.hang .frame{max-width:440px;margin:0 auto}
+.hang .frame .mat img{aspect-ratio:1/1;object-position:50% 20%}
+.hang .label{margin:22px auto 0}
+
+.address{padding:64px 0}
+.addr-board{border:1px solid var(--ink);background:#fff;padding:30px 24px;display:grid;gap:24px;position:relative}
+.addr-board::before{content:"";position:absolute;top:8px;right:8px;bottom:8px;left:8px;border:1px solid var(--rule);pointer-events:none}
+.addr-board > *{position:relative}
+.addr-board .eyebrow{display:inline-block;font-size:.8125rem;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--walnut);padding:4px 10px;margin-bottom:14px}
+.addr-board .big{font-family:var(--serif);font-weight:900;font-size:3.25rem;line-height:1}
+.addr-board .city{font-family:var(--serif);font-size:1.5rem;color:var(--walnut);margin-top:6px}
+.addr-board .note{color:var(--muted);font-size:.9375rem;margin-top:14px;max-width:34em}
+.addr-actions{display:grid;gap:10px}
+.addr-actions .tel{font-family:var(--serif);font-size:1.75rem;font-weight:700;color:var(--ink);text-decoration:none;direction:ltr;unicode-bidi:isolate;display:inline-flex;align-items:center;min-height:48px;justify-self:start}
+
+.services{padding:64px 0 72px;background:var(--wall);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.services h2,.voices h2,.hours h2{font-size:2rem;margin-bottom:10px}
+.section-lead{color:var(--muted);max-width:36em;margin-bottom:34px}
+.salon{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:26px 16px;align-items:center}
+.piece{display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--serif);font-weight:500;font-size:1.125rem;line-height:1.3;color:var(--ink)}
+.piece span{display:block;width:100%}
+.p1{background:var(--walnut);padding:12px;box-shadow:inset 0 0 0 1px var(--walnut-dk),inset 0 0 0 4px var(--walnut-lt),inset 0 0 0 5px var(--walnut-dk),0 16px 22px -18px rgba(31,27,22,.6)}
+.p1 span{background:#fff;padding:34px 10px;box-shadow:inset 0 0 0 1px var(--mat-edge)}
+.p2{background:var(--gold);padding:7px;box-shadow:inset 0 0 0 1px #806a3b,inset 0 0 0 3px #c2a874,0 16px 22px -18px rgba(31,27,22,.6)}
+.p2 span{background:#f4efe4;padding:48px 10px;box-shadow:inset 0 0 0 1px #e1d6c1}
+.p3{background:#26211c;padding:5px;box-shadow:0 16px 22px -18px rgba(31,27,22,.6)}
+.p3 span{background:#fff;padding:26px 14px;box-shadow:inset 0 0 0 10px #fff,inset 0 0 0 11px #e0d8ca}
+.p4{background:#efe9de;padding:10px;box-shadow:inset 0 0 0 1px #cfc5b3,0 16px 22px -18px rgba(31,27,22,.6)}
+.p4 span{background:#fff;padding:40px 10px;box-shadow:inset 0 0 0 1px var(--mat-edge)}
+
+.voices{padding:64px 0}
+.voices-grid{display:grid;gap:40px}
+.wall-photo .frame{max-width:520px}
+.wall-photo .frame .mat img{aspect-ratio:3/2;object-position:100% 0}
+.wall-photo .label{margin-top:20px}
+.labels{display:grid;gap:18px}
+.wl{background:#fff;border:1px solid var(--rule);padding:20px 20px 6px;margin:0}
+.wl .who{font-family:var(--serif);font-weight:700;font-size:1.0625rem}
+.wl .meta{font-size:.8125rem;color:var(--muted);margin-bottom:10px}
+.wl blockquote{margin:0;font-size:1.0625rem;line-height:1.7}
+.wl a{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem}
+.wl-en{border-color:var(--ink)}
+.wl-en blockquote{font-family:var(--serif);font-size:1.3125rem;line-height:1.5;text-align:left}
+.rating-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:8px 0 30px}
+.rating-line .n{font-family:var(--serif);font-size:2.75rem;font-weight:900;line-height:1;color:var(--walnut)}
+.rating-line .of{color:var(--muted);font-size:.9375rem}
+
+.hours{padding:64px 0;background:var(--wall);border-top:1px solid var(--rule)}
+.hours-grid{display:grid;gap:28px}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:8px 14px;border:1px solid var(--ink);background:#fff;margin-top:10px;min-height:44px}
+.status .dot{width:10px;height:10px;border-radius:50%;background:#8a8276;flex:none}
+.status.open .dot{background:#3f6b3a}
+.status.closed .dot{background:#9a4a2f}
+.status[hidden]{display:none}
+.ht{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--rule)}
+.ht th,.ht td{padding:16px 18px;border-bottom:1px solid var(--rule)}
+.ht th{font-weight:600;text-align:right;font-size:1.0625rem}
+.ht td{font-family:var(--serif);font-size:1.1875rem;text-align:left}
+.ht td span{direction:ltr;unicode-bidi:isolate}
+.ht tr:last-child th,.ht tr:last-child td{border-bottom:0}
+.ht tr.today{background:#f6f0e4}
+.ht tr.today th{box-shadow:inset -4px 0 0 var(--walnut)}
+.ht tr.today th::after{content:" · היום";color:var(--walnut);font-weight:700}
+.hours-src{font-size:.875rem;color:var(--muted);margin-top:12px}
+
+footer{background:var(--paper);border-top:1px solid var(--ink);padding:40px 0 48px;font-size:.875rem;color:var(--muted)}
+.foot-grid{display:grid;gap:18px}
+.foot-name{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--ink)}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.demo-line{border-top:1px solid var(--rule);padding-top:18px;grid-column:1/-1}
+
+@media (min-width:600px){
+  .salon{grid-template-columns:repeat(4,1fr);gap:24px;align-items:end}
+  .addr-actions{grid-template-columns:auto auto;justify-content:start;align-items:center;gap:12px}
+  .addr-actions .tel{grid-column:1/-1}
+}
+@media (min-width:900px){
+  .wrap{padding:0 40px}
+  .mark-sub{display:inline}
+  .mast nav{display:flex;gap:22px}
+  .hero{padding:64px 0 88px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+  .hero-copy h1{font-size:3.5rem}
+  .headline-quote blockquote{font-size:2.125rem}
+  .hang .frame{max-width:470px}
+  .addr-board{grid-template-columns:1.3fr 1fr;align-items:end;padding:52px 56px}
+  .addr-board .big{font-size:5.5rem}
+  .addr-actions{grid-template-columns:1fr;justify-items:stretch}
+  .salon{gap:44px;padding:0 24px}
+  .salon .p1{transform:translateY(-16px)}
+  .salon .p3{transform:translateY(12px)}
+  .voices-grid{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .labels{grid-template-columns:1fr 1fr;padding-top:8px}
+  .labels .wl-en{grid-column:1/-1}
+  .hours-grid{grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn{transition:background-color .15s ease}
 }
 </style>
 </head>
 <body>
-<div class="demo-bar" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
-<header class="top"><div class="wrap">
-  <div class="brand">מיכה מסגרות לתמונות</div>
-  <nav aria-label="ניווט"><a href="#services">מה עושים כאן</a><a href="#reviews">ביקורות</a><a href="#visit">שעות וכתובת</a></nav>
-</div></header>
+
+<div class="notice" role="note"><b>סקיצה ראשונית לצורך המחשה בלבד</b> · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
+
+<header class="mast">
+  <div class="wrap">
+    <a class="mark" href="#top" id="top"><span class="mark-name">מיכה מסגרות לתמונות</span><span class="mark-sub">ירושלים</span></a>
+    <nav aria-label="ניווט ראשי">
+      <a href="#address">כתובת</a>
+      <a href="#services">מה עושים כאן</a>
+      <a href="#voices">לקוחות</a>
+      <a href="#hours">שעות</a>
+    </nav>
+    <a class="btn btn-solid" href="tel:+972544879351" aria-label="התקשרו: 054-487-9351"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>התקשרו</a>
+  </div>
+</header>
+
 <main>
-<div class="hero"><div class="wrap">
-  <p class="kicker">מסגור תמונות · ירושלים</p>
-  <h1>מיכה מסגרות לתמונות</h1>
-  <p class="lead">מסגור ציורים, תמונות ואומנות בירושלים</p>
-  <p class="rating"><strong>4.9</strong> מתוך 5 · 69 ביקורות בגוגל <span class="muted">(נבדק 18.12.2026)</span></p>
-  <div class="ctas"><a class="btn btn-main" href="tel:0544879351">התקשרו 054-487-9351</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">ניווט בגוגל מפות</a><a class="btn" href="https://waze.com/ul?q=%D7%90%D7%91%D7%99%D7%A9%D7%99%202%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&amp;navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a></div>
-</div></div>
-
-<section id="services"><div class="wrap">
-  <h2>מה עושים כאן</h2>
-  <ul class="services"><li>מסגור ציורים</li><li>מסגור תמונות</li><li>התאמת מסגרת לאומנות</li><li>ייעוץ בבחירת מסגרת</li></ul>
-  <p class="note">הרשימה מבוססת על מידע ציבורי (גוגל, ביקורות, רשתות). אינה מחירון ואינה רשימה סופית.</p>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <h2>מה אומרים הלקוחות</h2>
-  <div class="quotes"><figure class="quote"><blockquote dir="auto">"מיכה איש מקצועי, אדיב וסבלני. מסגר לנו שני ציורים שמאד היו יקרים לנו. עשה עבודה יפה ואנחנו ממש מרוצים, תודה מיכה."</blockquote><figcaption>Yaniv · Google Maps · לפני 3 שנים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"עבודה מקצועית, מהירה ועלות סבירה. תוך יומיים קיבלתי 3 תמונות ממוסגרות כפי שביקשתי. מומלץ בחום"</blockquote><figcaption>Ron F. · Google Maps · לפני 4 שנים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"מיכה איש מאוד נחמד, יכול להתאים מסגרת לאומנות מכל סוג."</blockquote><figcaption>Ela G. · Google Maps · לפני 5 שנים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"Micha has a great eye, lovely attitude and service, and professional experience. I love his work!"</blockquote><figcaption>עדכון מבקר · Google Maps · לפני שבועיים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure></div>
-</div></section>
-
-<section id="gallery"><div class="wrap">
-  <h2>גלריה</h2>
-  <div class="gallery"><div class="ph"><span>ציור ממוסגר</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>מבחר פרופילים</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>הסדנה</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div></div>
-</div></section>
-
-<section id="visit"><div class="wrap grid2">
-  <div>
-    <h2>שעות פתיחה</h2>
-    <table class="hours" id="hours"><tr data-days="0,1,2,3,4"><th>א׳–ה׳</th><td>10:00–18:00</td></tr><tr data-days="5"><th>ו׳</th><td>10:00–13:00</td></tr><tr data-days="6"><th>שבת</th><td>סגור</td></tr></table>
-    <p class="note">שעות לפי גוגל מפות (18.12.2026). מומלץ לוודא טלפונית.</p>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">חנות למסגרות תמונה · אבישי 2, ירושלים</p>
+      <h1>מיכה מסגרות לתמונות</h1>
+      <p class="desc">מסגור ציורים, תמונות ואומנות בירושלים</p>
+      <figure class="headline-quote">
+        <blockquote>״מיכה איש מאוד נחמד, יכול להתאים מסגרת לאומנות מכל סוג.״</blockquote>
+        <figcaption><bdi>Ela G.</bdi> · ביקורת ב-Google Maps · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption>
+      </figure>
+      <div class="cta">
+        <a class="btn btn-solid" href="tel:+972544879351">התקשרו <span dir="ltr">054-487-9351</span></a>
+        <a class="btn btn-line" href="#address">איך מגיעים</a>
+      </div>
+    </div>
+    <div class="hang">
+      <div class="frame">
+        <div class="mat">
+          <img src="img/framed-work.jpg" width="787" height="1400" alt="עבודה ממוסגרת">
+        </div>
+      </div>
+      <div class="label">
+        <p class="t">עבודה ממוסגרת</p>
+        <p class="m">צילום: מתוך עמוד העסק בגוגל מפות</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור התמונה</a>
+      </div>
+    </div>
   </div>
-  <div>
-    <h2>כתובת וקישורים</h2>
-    <p>אבישי 2, ירושלים</p>
-    <p><a href="tel:0544879351">054-487-9351</a></p>
-    <ul class="links"><li><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">גוגל מפות וביקורות</a></li></ul>
+</section>
+
+<section class="address" id="address" aria-labelledby="addr-h">
+  <div class="wrap">
+    <p class="room-tag"><span class="num">א׳</span>איפה אנחנו</p>
+    <div class="addr-board">
+      <div>
+        <h2 class="eyebrow" id="addr-h">הכתובת העדכנית</h2>
+        <p class="big">אבישי 2</p>
+        <p class="city">ירושלים</p>
+        <p class="note">זו הכתובת שמופיעה היום בעמוד העסק בגוגל מפות.</p>
+      </div>
+      <div class="addr-actions">
+        <a class="tel" href="tel:+972544879351">054-487-9351</a>
+        <a class="btn btn-solid" href="https://waze.com/ul?q=%D7%90%D7%91%D7%99%D7%A9%D7%99%202%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&amp;navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">פתיחה בגוגל מפות</a>
+      </div>
+    </div>
   </div>
-</div></section>
+</section>
+
+<section class="services" id="services" aria-labelledby="srv-h">
+  <div class="wrap">
+    <p class="room-tag"><span class="num">ב׳</span>מה עושים כאן</p>
+    <h2 id="srv-h">מביאים את העבודה, ובוחרים לה מסגרת</h2>
+    <p class="section-lead">השירותים כפי שהם עולים מעמוד העסק ומהביקורות בגוגל מפות.</p>
+    <ul class="salon">
+      <li class="piece p1"><span>מסגור ציורים</span></li>
+      <li class="piece p2"><span>מסגור תמונות</span></li>
+      <li class="piece p3"><span>התאמת מסגרת לאומנות</span></li>
+      <li class="piece p4"><span>ייעוץ בבחירת מסגרת</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="voices" id="voices" aria-labelledby="voices-h">
+  <div class="wrap">
+    <p class="room-tag"><span class="num">ג׳</span>ספר האורחים</p>
+    <div class="voices-grid">
+      <div class="wall-photo">
+        <h2 id="voices-h">מה כתבו לקוחות</h2>
+        <div class="rating-line">
+          <span class="n">4.9</span>
+          <span class="of">דירוג ממוצע מתוך 69 ביקורות ב-Google Maps</span>
+        </div>
+        <div class="frame gold">
+          <div class="mat">
+            <img src="img/gold-frame.jpg" width="1050" height="1400" alt="מסגרת מוזהבת על הקיר" loading="lazy">
+          </div>
+        </div>
+        <div class="label">
+          <p class="t">מסגרת מוזהבת על הקיר</p>
+          <p class="m">צילום: מתוך עמוד העסק בגוגל מפות</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור התמונה</a>
+        </div>
+      </div>
+      <div class="labels">
+        <figure class="wl wl-en">
+          <p class="who">עדכון מבקר</p>
+          <p class="meta">Google Maps · לפני שבועיים</p>
+          <blockquote dir="ltr" lang="en">“Micha has a great eye, lovely attitude and service, and professional experience. I love his work!”</blockquote>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a>
+        </figure>
+        <figure class="wl">
+          <p class="who"><bdi>Yaniv</bdi></p>
+          <p class="meta">Google Maps · לפני 3 שנים</p>
+          <blockquote>״מיכה איש מקצועי, אדיב וסבלני. מסגר לנו שני ציורים שמאד היו יקרים לנו. עשה עבודה יפה ואנחנו ממש מרוצים, תודה מיכה.״</blockquote>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a>
+        </figure>
+        <figure class="wl">
+          <p class="who"><bdi>Ron F.</bdi></p>
+          <p class="meta">Google Maps · לפני 4 שנים</p>
+          <blockquote>״עבודה מקצועית, מהירה ועלות סבירה. תוך יומיים קיבלתי 3 תמונות ממוסגרות כפי שביקשתי. מומלץ בחום״</blockquote>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hours" id="hours" aria-labelledby="hours-h">
+  <div class="wrap hours-grid">
+    <div>
+      <p class="room-tag"><span class="num">ד׳</span>שעות פתיחה</p>
+      <h2 id="hours-h">מתי אפשר לקפוץ</h2>
+      <p class="status" id="status" hidden><span class="dot"></span><span id="status-text"></span></p>
+    </div>
+    <div>
+      <table class="ht">
+        <caption class="vh">שעות פתיחה</caption>
+        <tbody>
+          <tr data-days="0,1,2,3,4"><th scope="row">ראשון–חמישי</th><td><span>10:00–18:00</span></td></tr>
+          <tr data-days="5"><th scope="row">שישי</th><td><span>10:00–13:00</span></td></tr>
+          <tr data-days="6"><th scope="row">שבת</th><td>סגור</td></tr>
+        </tbody>
+      </table>
+      <p class="hours-src">השעות לפי עמוד העסק בגוגל מפות. בחגים כדאי להתקשר לפני שמגיעים.</p>
+    </div>
+  </div>
+</section>
 </main>
-<footer><div class="wrap">
-  <p><strong>הערת דמו:</strong> זוהי סקיצה ראשונית שהוכנה לצורך המחשה בלבד, ללא דומיין פעיל וללא איסוף נתונים. האתר אינו רשמי ואינו מופעל על ידי מיכה מסגרות לתמונות.</p>
-  <p>המידע נאסף ממקורות ציבוריים בתאריך 18.12.2026. ביקורות מובאות כלשונן, עם קישור למקור. תמונות לא הוטמעו.</p>
-  <p>מקורות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">גוגל מפות</a> · <a href="https://www.d.co.il/80030219/50940/" target="_blank" rel="noopener">דפי זהב</a> · <a href="https://easy.co.il/page/27250219" target="_blank" rel="noopener">איזי</a></p>
-</div></footer>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">מיכה מסגרות לתמונות</p>
+      <p>אבישי 2, ירושלים · <a href="tel:+972544879351"><span dir="ltr">054-487-9351</span></a></p>
+    </div>
+    <div>
+      <p>תמונות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a></p>
+    </div>
+    <p class="demo-line">סקיצה לא רשמית שנבנתה על בסיס מידע ציבורי שנאסף ב-18.12.2026. סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים.</p>
+  </div>
+</footer>
+
 <script>
-(function () {
-  var d = new Date().getDay(); // 0 = ראשון
-  var rows = document.querySelectorAll('#hours tr[data-days]');
-  for (var i = 0; i < rows.length; i++) {
-    var days = rows[i].getAttribute('data-days').split(',');
-    if (days.indexOf(String(d)) !== -1) rows[i].className = 'today';
+(function(){
+  var rows=document.querySelectorAll('.ht tr[data-days]');
+  var st=document.getElementById('status'),tx=document.getElementById('status-text');
+  var day,mins,map={},i;
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Jerusalem',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+    for(i=0;i<parts.length;i++){map[parts[i].type]=parts[i].value;}
+    day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(map.weekday);
+    mins=(parseInt(map.hour,10)%24)*60+parseInt(map.minute,10);
+  }catch(e){return;}
+  if(day<0||isNaN(mins))return;
+  for(i=0;i<rows.length;i++){
+    if((','+rows[i].getAttribute('data-days')+',').indexOf(','+day+',')>-1){rows[i].className='today';}
   }
+  var open=600,close=day<=4?1080:(day===5?780:0);
+  st.className='status';
+  if(close&&mins>=open&&mins<close){
+    st.className+=' open';
+    tx.textContent='פתוח עכשיו · עד '+(close===1080?'18:00':'13:00');
+  }else{
+    st.className+=' closed';
+    tx.textContent=(close&&mins<open)?'סגור כרגע · נפתח היום ב-10:00':'סגור כרגע';
+  }
+  st.hidden=false;
 })();
 </script>
 </body>
