@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>מיכה מסגרות לתמונות – סקיצת אתר (דמו)</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;700&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf8f4; --ink: #1e1e1e; --accent: #6b4f3a; --accent2: #9c8250;
+  --line: #d7d5d2;
+  --soft: #ebe5da;
+  --dash: #adaca9;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.7 "Assistant", system-ui, sans-serif; }
+h1, h2, h3 { font-family: "Frank Ruhl Libre", serif; line-height: 1.2; margin: 0 0 .5em; font-weight: 700; }
+a { color: var(--accent); text-underline-offset: 3px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.demo-bar { position: sticky; top: 0; z-index: 10; background: var(--ink); color: var(--bg); font-size: .875rem; text-align: center; padding: 8px 16px; }
+header.top { border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 14px; flex-wrap: wrap; }
+.brand { font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 1.15rem; }
+nav a { color: var(--ink); text-decoration: none; margin-inline-start: 16px; font-size: .95rem; }
+nav a:hover { color: var(--accent); }
+.hero { padding: 64px 0 48px; }
+.kicker { color: var(--accent); font-weight: 700; letter-spacing: .02em; margin: 0 0 10px; }
+.hero h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); max-width: 18ch; }
+.hero .lead { font-size: 1.2rem; max-width: 46ch; margin: 0 0 24px; }
+.rating { margin: 0 0 28px; }
+.rating strong { color: var(--accent); font-size: 1.3rem; }
+.muted { opacity: .7; font-size: .9em; }
+.ctas { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-block; padding: 12px 20px; border: 1.5px solid var(--ink); border-radius: 6px; color: var(--ink); text-decoration: none; font-weight: 500; min-height: 48px; }
+.btn:hover { background: var(--soft); }
+.btn-main { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-main:hover { background: var(--ink); border-color: var(--ink); }
+section { padding: 48px 0; border-top: 1px solid var(--line); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+ul.services { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+ul.services li { background: var(--soft); border-inline-start: 3px solid var(--accent); padding: 12px 14px; border-radius: 4px; }
+.note { font-size: .9rem; opacity: .75; margin-top: 14px; }
+.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.quote { margin: 0; background: #fffdf9; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+.quote blockquote { margin: 0 0 12px; font-size: 1.05rem; }
+.quote figcaption { font-size: .85rem; opacity: .8; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.ph { aspect-ratio: 4/3; border: 2px dashed var(--dash); border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 14px; background: var(--soft); }
+.ph span { font-weight: 700; margin-bottom: 6px; }
+.ph small { font-size: .8rem; opacity: .75; line-height: 1.5; }
+table.hours { width: 100%; border-collapse: collapse; }
+table.hours th, table.hours td { text-align: start; padding: 10px 6px; border-bottom: 1px solid var(--line); }
+table.hours tr.today { background: var(--soft); font-weight: 700; }
+table.hours tr.today th::after { content: " · היום"; color: var(--accent); font-weight: 500; }
+ul.links { list-style: none; padding: 0; margin: 0; }
+ul.links li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+footer { background: var(--ink); color: var(--bg); padding: 36px 0 48px; font-size: .9rem; }
+footer a { color: var(--bg); }
+footer h3 { font-size: 1rem; }
+footer ul { padding-inline-start: 18px; margin: 8px 0 0; }
+footer li { word-break: break-all; }
+@media (max-width: 760px) {
+  .grid2 { grid-template-columns: 1fr; gap: 28px; }
+  .gallery { grid-template-columns: 1fr; }
+  nav { display: none; }
+  .hero { padding: 40px 0 32px; }
+  .btn { flex: 1 1 100%; text-align: center; }
+}
+</style>
+</head>
+<body>
+<div class="demo-bar" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
+<header class="top"><div class="wrap">
+  <div class="brand">מיכה מסגרות לתמונות</div>
+  <nav aria-label="ניווט"><a href="#services">מה עושים כאן</a><a href="#reviews">ביקורות</a><a href="#visit">שעות וכתובת</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <p class="kicker">מסגור תמונות · ירושלים</p>
+  <h1>מיכה מסגרות לתמונות</h1>
+  <p class="lead">מסגור ציורים, תמונות ואומנות בירושלים</p>
+  <p class="rating"><strong>4.9</strong> מתוך 5 · 69 ביקורות בגוגל <span class="muted">(נבדק 18.12.2026)</span></p>
+  <div class="ctas"><a class="btn btn-main" href="tel:0544879351">התקשרו 054-487-9351</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">ניווט בגוגל מפות</a><a class="btn" href="https://waze.com/ul?q=%D7%90%D7%91%D7%99%D7%A9%D7%99%202%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&amp;navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <h2>מה עושים כאן</h2>
+  <ul class="services"><li>מסגור ציורים</li><li>מסגור תמונות</li><li>התאמת מסגרת לאומנות</li><li>ייעוץ בבחירת מסגרת</li></ul>
+  <p class="note">הרשימה מבוססת על מידע ציבורי (גוגל, ביקורות, רשתות). אינה מחירון ואינה רשימה סופית.</p>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <h2>מה אומרים הלקוחות</h2>
+  <div class="quotes"><figure class="quote"><blockquote dir="auto">"מיכה איש מקצועי, אדיב וסבלני. מסגר לנו שני ציורים שמאד היו יקרים לנו. עשה עבודה יפה ואנחנו ממש מרוצים, תודה מיכה."</blockquote><figcaption>Yaniv · Google Maps · לפני 3 שנים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"עבודה מקצועית, מהירה ועלות סבירה. תוך יומיים קיבלתי 3 תמונות ממוסגרות כפי שביקשתי. מומלץ בחום"</blockquote><figcaption>Ron F. · Google Maps · לפני 4 שנים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"מיכה איש מאוד נחמד, יכול להתאים מסגרת לאומנות מכל סוג."</blockquote><figcaption>Ela G. · Google Maps · לפני 5 שנים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure><figure class="quote"><blockquote dir="auto">"Micha has a great eye, lovely attitude and service, and professional experience. I love his work!"</blockquote><figcaption>עדכון מבקר · Google Maps · לפני שבועיים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">למקור</a></figcaption></figure></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <h2>גלריה</h2>
+  <div class="gallery"><div class="ph"><span>ציור ממוסגר</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>מבחר פרופילים</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div><div class="ph"><span>הסדנה</span><small>כאן תשולב תמונה אמיתית של העסק<br>(באישור העסק – לא הוטמעו תמונות בסקיצה)</small></div></div>
+</div></section>
+
+<section id="visit"><div class="wrap grid2">
+  <div>
+    <h2>שעות פתיחה</h2>
+    <table class="hours" id="hours"><tr data-days="0,1,2,3,4"><th>א׳–ה׳</th><td>10:00–18:00</td></tr><tr data-days="5"><th>ו׳</th><td>10:00–13:00</td></tr><tr data-days="6"><th>שבת</th><td>סגור</td></tr></table>
+    <p class="note">שעות לפי גוגל מפות (18.12.2026). מומלץ לוודא טלפונית.</p>
+  </div>
+  <div>
+    <h2>כתובת וקישורים</h2>
+    <p>אבישי 2, ירושלים</p>
+    <p><a href="tel:0544879351">054-487-9351</a></p>
+    <ul class="links"><li><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">גוגל מפות וביקורות</a></li></ul>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p><strong>הערת דמו:</strong> זוהי סקיצה ראשונית שהוכנה לצורך המחשה בלבד, ללא דומיין פעיל וללא איסוף נתונים. האתר אינו רשמי ואינו מופעל על ידי מיכה מסגרות לתמונות.</p>
+  <p>המידע נאסף ממקורות ציבוריים בתאריך 18.12.2026. ביקורות מובאות כלשונן, עם קישור למקור. תמונות לא הוטמעו.</p>
+  <p>מקורות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9E%D7%99%D7%9B%D7%94+%D7%9E%D7%A1%D7%92%D7%A8%D7%95%D7%AA+%D7%9C%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA+%D7%90%D7%91%D7%99%D7%A9%D7%99+2+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">גוגל מפות</a> · <a href="https://www.d.co.il/80030219/50940/" target="_blank" rel="noopener">דפי זהב</a> · <a href="https://easy.co.il/page/27250219" target="_blank" rel="noopener">איזי</a></p>
+</div></footer>
+<script>
+(function () {
+  var d = new Date().getDay(); // 0 = ראשון
+  var rows = document.querySelectorAll('#hours tr[data-days]');
+  for (var i = 0; i < rows.length; i++) {
+    var days = rows[i].getAttribute('data-days').split(',');
+    if (days.indexOf(String(d)) !== -1) rows[i].className = 'today';
+  }
+})();
+</script>
+</body>
+</html>
