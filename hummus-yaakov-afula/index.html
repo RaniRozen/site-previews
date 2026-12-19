@@ -232,6 +232,8 @@ h2{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:700}
   .store img{height:120vw;max-height:440px}
 }
 </style>
+<style id="site-guard">img,picture,svg,video{-webkit-user-drag:none;-webkit-touch-callout:none}body{-webkit-user-select:none;user-select:none}input,textarea,select,[contenteditable],a[href^="tel:"],a[href^="mailto:"],address{-webkit-user-select:text;user-select:text}</style>
+<script id="site-guard-js">(function(){var d=document,ok=function(n){n=n&&(n.nodeType===1?n:n.parentElement);return !!(n&&n.closest&&n.closest('input,textarea,select,[contenteditable],a[href^="tel:"],a[href^="mailto:"],address'))};d.addEventListener('contextmenu',function(e){if(!ok(e.target))e.preventDefault()});d.addEventListener('dragstart',function(e){if(e.target&&e.target.tagName==='IMG')e.preventDefault()});d.addEventListener('copy',function(e){var s=window.getSelection();if(s&&!ok(s.anchorNode))e.preventDefault()});d.addEventListener('keydown',function(e){var c=e.code,m=e.ctrlKey||e.metaKey;if(c==='F12'||(m&&(c==='KeyU'||c==='KeyS')&&!e.shiftKey)||(m&&(e.shiftKey||e.altKey)&&(c==='KeyI'||c==='KeyJ'||c==='KeyC'))||(e.metaKey&&e.altKey&&c==='KeyU'))e.preventDefault()})})();</script>
 </head>
 <body>
 
