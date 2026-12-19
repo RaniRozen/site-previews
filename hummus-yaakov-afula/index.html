@@ -34,6 +34,7 @@
   --line:#cdb98f;
   --wood:#6f4826;
   --wood-light:#8a5d35;
+  --plaster:#ece3cf;
   --tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23efe4cc'/%3E%3Cpath d='M24 5c5 7 5 12 0 19c-5-7-5-12 0-19zM24 43c-5-7-5-12 0-19c5 7 5 12 0 19zM5 24c7-5 12-5 19 0c-7 5-12 5-19 0zM43 24c-7 5-12 5-19 0c7-5 12-5 19 0z' fill='%234c5823'/%3E%3Ccircle cx='24' cy='24' r='3.2' fill='%239a3f24'/%3E%3Cpath d='M0 7a7 7 0 0 0 7-7H0zM48 7a7 7 0 0 1-7-7h7zM0 41a7 7 0 0 1 7 7H0zM48 41a7 7 0 0 0-7 7h7z' fill='%23b07a4a'/%3E%3Cpath d='M.5 .5h47v47H.5z' fill='none' stroke='%23d8c59c'/%3E%3C/svg%3E");
 }
 *{box-sizing:border-box}
@@ -50,7 +51,8 @@ h1,h2,h3{font-family:"Rubik",Arial,sans-serif;line-height:1.15;margin:0}
 
 .demo{background:var(--olive-dark);color:#f4eee1;font-size:.875rem;text-align:center;padding:7px 14px;line-height:1.45}
 
-.front{background:var(--tile) center top/56px 56px repeat;padding:34px 0 0;border-bottom:3px solid var(--wood)}
+.front{background:var(--plaster);padding:34px 0 0;border-bottom:3px solid var(--wood)}
+.splash{height:104px;margin-top:40px;background:var(--tile) center top/52px 52px repeat;border-top:4px solid var(--wood-light)}
 .hook{display:flex;justify-content:space-between;width:min(78%,520px);margin:0 auto;height:26px}
 .hook i{width:2px;background:var(--wood);display:block}
 .signboard{max-width:680px;margin:0 auto;background:var(--paper);border:12px solid var(--wood);outline:2px solid var(--wood-light);outline-offset:-18px;border-radius:4px;text-align:center;padding:26px 18px 24px}
@@ -75,7 +77,7 @@ h1,h2,h3{font-family:"Rubik",Arial,sans-serif;line-height:1.15;margin:0}
 .btn.wolt:hover{background:#82341d;border-color:#82341d}
 .btn svg{width:20px;height:20px;flex:none}
 
-.table-row{margin-top:58px;background:var(--wood);border-top:6px solid var(--wood-light);padding:0 0 18px}
+.table-row{margin-top:0;background:var(--wood);border-top:6px solid var(--wood-light);padding:0 0 18px}
 .bowls{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 18px 6px;margin-top:-40px;scrollbar-width:none}
 .bowls::-webkit-scrollbar{display:none}
 .bowl{flex:0 0 auto;scroll-snap-align:center;margin:0;text-align:center;width:150px}
@@ -125,9 +127,20 @@ h2{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:700}
 .slip footer{margin-top:12px;font-size:.9rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
 .slip footer strong{color:var(--ink)}
 .slip footer a{color:var(--olive);font-weight:700;display:inline-block;padding:12px 6px;margin:-12px -6px}
+.pull{padding:72px 0 8px;text-align:center}
+.pull figure{margin:0 auto;max-width:900px}
+.pull blockquote{text-wrap:balance}
+.pull blockquote{margin:0;font-family:"Rubik",sans-serif;font-weight:900;font-size:clamp(2rem,8.5vw,3.6rem);line-height:1.15;color:var(--ink)}
+.pull blockquote::before,.pull blockquote::after{color:var(--paprika)}
+.pull blockquote::before{content:"״"}
+.pull blockquote::after{content:"״"}
+.pull figcaption{margin-top:16px;font-size:.95rem;color:var(--ink-soft)}
+.pull figcaption::before{content:"";display:block;width:64px;margin:0 auto 14px;border-top:3px solid var(--olive)}
+.pull a{color:var(--olive);font-weight:700;display:inline-block;padding:12px 6px;margin:-12px -6px}
 .rating-note{margin-top:20px;font-size:.98rem;color:var(--ink-soft)}
 
-.visit{background:var(--tile) center/56px 56px repeat;border-top:3px solid var(--wood)}
+.visit{background:var(--plaster);border-top:3px solid var(--wood);position:relative;padding-top:96px}
+.visit::before{content:"";position:absolute;top:0;left:0;right:0;height:40px;background:var(--tile) center top/40px 40px repeat-x;border-bottom:3px solid var(--wood-light)}
 .visit-card{background:var(--paper);border:2px solid var(--ink);border-radius:4px;padding:24px 18px;display:grid;gap:28px}
 .addr{font-family:"Rubik",sans-serif;font-weight:700;font-size:1.7rem;margin:6px 0 2px}
 .contact-list{display:grid;gap:10px;margin-top:16px}
@@ -171,12 +184,17 @@ h2{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:700}
   .wrap{padding:0 36px}
   .front{padding-top:44px}
   .signboard{padding:34px 40px 30px}
-  .table-row{margin-top:70px}
+  .splash{height:128px;margin-top:52px}
   .bowls{justify-content:center;overflow:visible;margin-top:-50px}
   .bowl{width:172px}
   .bowl img{width:172px;height:172px}
-  .wall{grid-template-columns:6fr 5fr;gap:44px}
-  .slips{grid-template-columns:repeat(4,1fr);gap:22px}
+  .wall{grid-template-columns:6fr 5fr;gap:44px;align-items:stretch}
+  .wall-photo{display:flex;flex-direction:column}
+  .wall-photo img{flex:1;aspect-ratio:auto;min-height:0;height:100%}
+  .signboard{max-width:760px}
+  .front{padding-top:36px}
+  .slips{grid-template-columns:repeat(3,1fr);gap:28px}
+  .pull blockquote{font-size:3.6rem}
   .slip:nth-child(odd){transform:rotate(-1.2deg)}
   .slip:nth-child(even){transform:rotate(1deg);margin-top:14px}
   .visit-card{grid-template-columns:1.1fr 1fr .8fr;padding:36px;gap:40px;align-items:start}
@@ -228,6 +246,7 @@ h2{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:700}
       </div>
     </div>
   </div>
+  <div class="splash" aria-hidden="true"></div>
   <div class="table-row">
     <div class="bowls" role="group" aria-label="מנות מהחומוסייה">
       <figure class="bowl"><a href="#p-spread"><img src="img/thumb/spread.jpg" width="360" height="360" alt="מגשי חומוס עם תוספות שונות" fetchpriority="high"><figcaption>המגשים</figcaption></a></figure>
@@ -287,6 +306,15 @@ h2{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:700}
   </div>
 </section>
 
+<section class="pull" aria-label="ציטוט מביקורת בגוגל">
+  <div class="wrap">
+    <figure>
+      <blockquote>אחת ממנות החומוס הכי טעימות שאכלתי</blockquote>
+      <figcaption><bdi dir="ltr">Shalom M.</bdi> · ביקורת בגוגל מפות, לפני שבועיים · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור<span class="sr"> (נפתח בחלון חדש)</span></a></figcaption>
+    </figure>
+  </div>
+</section>
+
 <section id="reviews" aria-labelledby="rev-h">
   <div class="wrap">
     <p class="kicker">מה כותבים אחרי הארוחה</p>
@@ -296,22 +324,17 @@ h2{font-size:clamp(1.9rem,7vw,2.8rem);font-weight:700}
         <figure class="slip">
           <div class="head"><span>ביקורת · Google Maps</span><span>לפני שבוע</span></div>
           <blockquote>אוכל חם וטרי, פיתות מעולות ולא קמחיות, שירות אדיב ונעים. ממליץ בחום</blockquote>
-          <footer><strong><bdi>Eitan F.</bdi></strong><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור<span class="sr"> (נפתח בחלון חדש)</span></a></footer>
+          <footer><strong><bdi dir="ltr">Eitan F.</bdi></strong><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור<span class="sr"> (נפתח בחלון חדש)</span></a></footer>
         </figure>
         <figure class="slip">
           <div class="head"><span>ביקורת · Google Maps</span><span>לפני שבועיים</span></div>
           <blockquote>מקום מצוין לחומוס חם על הבוקר. טרי טעים ובשפע. פיתה מצוינת.</blockquote>
-          <footer><strong><bdi>srulik b.</bdi></strong><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור<span class="sr"> (נפתח בחלון חדש)</span></a></footer>
+          <footer><strong><bdi dir="ltr">srulik b.</bdi></strong><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור<span class="sr"> (נפתח בחלון חדש)</span></a></footer>
         </figure>
         <figure class="slip">
           <div class="head"><span>ביקורת · Google Maps</span><span>לפני שבוע</span></div>
           <blockquote>חומוס טעים וטרי, פיתות טעימות ופלאפל טעים, הכל טרי ונעים, מומלץ</blockquote>
           <footer><strong><bdi>צביקה ה.</bdi></strong><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור<span class="sr"> (נפתח בחלון חדש)</span></a></footer>
-        </figure>
-        <figure class="slip">
-          <div class="head"><span>ביקורת · Google Maps</span><span>לפני שבועיים</span></div>
-          <blockquote>אחת ממנות החומוס הכי טעימות שאכלתי</blockquote>
-          <footer><strong><bdi>Shalom M.</bdi></strong><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%99%D7%A2%D7%A7%D7%91+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D+5+%D7%A2%D7%A4%D7%95%D7%9C%D7%94" target="_blank" rel="noopener">למקור<span class="sr"> (נפתח בחלון חדש)</span></a></footer>
         </figure>
       </div>
     </div>
