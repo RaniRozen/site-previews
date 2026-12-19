@@ -2,352 +2,363 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>לחם בוכרי מישאלי · מאפייה בוכרית ברמלה</title>
-<meta name="description" content="לחם בוכרי מישאלי, מאפייה בוכרית בשדרות דוד רזיאל 18, רמלה. שעות פתיחה, טלפון ודרכי הגעה.">
+<title>לחם בוכרי מישאלי · שדרות דוד רזיאל 18, רמלה</title>
+<meta name="description" content="לחם בוכרי מישאלי: מאפייה בוכרית בשדרות דוד רזיאל 18, רמלה. לחם בוכרי, פיתה בוכארית, סמסה ומאפי בשר וכבש. שעות פתיחה, טלפון ודרכי הגעה.">
+<meta name="theme-color" content="#e8b631">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://lechem-bukhari-ramla.pages.dev/">
+<meta property="og:image" content="https://lechem-bukhari-ramla.pages.dev/img/oven.jpg">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="788">
+<meta property="og:title" content="לחם בוכרי מישאלי · שדרות דוד רזיאל 18, רמלה">
+<meta property="og:description" content="סקיצה ראשונית לאתר: לחם בוכרי, פיתה בוכארית, סמסה ומאפי בשר וכבש. שעות פתיחה, טלפון ודרכי הגעה.">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;900&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --wheat:#f5ede0;
-  --paper:#fbf7f0;
-  --ink:#2a2118;
-  --ink-soft:#4d3f31;
-  --terra:#9c4a26;
-  --terra-dark:#7d3a1c;
-  --toast:#5b3a22;
-  --sesame:#c9a66b;
-  --rule:#d9c6a6;
-  --serif:"Frank Ruhl Libre","David Libre",Georgia,serif;
-  --sans:"Assistant","Arial Hebrew",Arial,sans-serif;
+  --wall:#e8b631;
+  --wall-deep:#d9a21c;
+  --paper:#faf6ee;
+  --bag:#efe5d3;
+  --ink:#1d1813;
+  --ink-2:#4a3f33;
+  --serif:"Frank Ruhl Libre",Georgia,serif;
+  --sans:"Heebo","Arial Hebrew",Arial,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--wheat);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.7;overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;overflow-x:hidden;padding-bottom:76px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+@supports (overflow:clip){html,body{overflow-x:clip}}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:4px}
-h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;margin:0}
-p{margin:0}
-.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.demo a:focus-visible,.queue a:focus-visible{outline-color:var(--wall)}
+.tandoor figcaption a,.credit a,.loaf figcaption a,.lede cite a,.score a,.facts a,.foot a{padding:13px 0}
+h1,h2,h3,p,figure,blockquote,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
 
-.demo-bar{background:var(--toast);color:#f5ede0;font-size:.8125rem;line-height:1.5;text-align:center;padding:7px 16px}
+.demo{background:var(--ink);color:#f3ecdf;font-size:.8125rem;line-height:1.5;text-align:center;padding:7px 14px}
 
-.plate{border-bottom:1px solid var(--rule)}
-.plate .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px}
-.brand svg{flex:none}
-.brand b{font-family:var(--serif);font-weight:700;font-size:1.25rem;line-height:1.1;display:block}
-.brand small{display:block;font-size:.8125rem;color:var(--ink-soft);line-height:1.3}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;white-space:nowrap}
-.btn svg{flex:none}
-.btn:hover{background:var(--ink);color:var(--paper)}
-.btn-solid{background:var(--terra);border-color:var(--terra);color:#fff}
-.btn-solid:hover{background:var(--terra-dark);border-color:var(--terra-dark);color:#fff}
-.plate .btn{padding:0 16px}
-.plate .btn .long{display:none}
+/* שלט החנות */
+.facade{background:var(--wall);border-bottom:3px solid var(--ink)}
+.facade .wrap{padding-top:22px;padding-bottom:26px}
+.sign{background:#fff;border:3px solid var(--ink);padding:14px 16px 12px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.sign .stamp{width:64px;height:64px}
+.sign small{display:block;font-weight:700;font-size:.8125rem;letter-spacing:.04em;color:var(--ink-2)}
+.sign h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.1rem,9vw,4.6rem);line-height:1;letter-spacing:-.01em}
+.street{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 18px;margin-top:14px;font-weight:700}
+.street .num{font-family:var(--serif);font-weight:900;font-size:1.5rem}
+.now{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:4px 12px;font-size:.9375rem;font-weight:700}
+.now i{width:9px;height:9px;border-radius:50%;background:#e9e2d4;display:inline-block}
+.now.open i{background:var(--wall)}
 
-.opener{padding:28px 0 0}
-.opener-grid{display:grid;gap:24px}
-.kicker{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--terra);font-size:.9375rem}
-.kicker::before{content:"";width:28px;height:2px;background:var(--terra);flex:none}
-.opener h1{font-size:clamp(2.9rem,13vw,6.4rem);font-weight:900;margin-top:10px;line-height:.98}
-.opener h1 .line2{display:block;color:var(--terra)}
-.lede{margin-top:18px;font-size:1.1875rem;color:var(--ink-soft);max-width:30ch}
-.opener-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+/* קיר התנור */
+.tandoor{position:relative;border-bottom:3px solid var(--ink)}
+.tandoor img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%}
+.tandoor figcaption{position:absolute;left:10px;bottom:10px;background:var(--paper);font-size:.75rem;padding:2px 8px;border:1px solid var(--ink)}
+.tandoor figcaption a{text-decoration:underline}
 
-.photo-stack{position:relative;margin:4px -20px 0}
-.photo-oven{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:60% 30%}
-.photo-round{position:absolute;width:38%;max-width:220px;aspect-ratio:1/1;object-fit:cover;border-radius:50%;border:6px solid var(--wheat);left:14px;bottom:-34px}
-.photo-cap{font-size:.8125rem;color:var(--ink-soft);padding:8px 20px 0;max-width:62%}
+.lede{padding:30px 0 34px}
+.lede blockquote{font-family:var(--serif);font-weight:900;font-size:clamp(1.75rem,6.4vw,3rem);line-height:1.15}
+.lede blockquote::before{content:"„";color:var(--wall-deep)}
+.lede blockquote::after{content:"”";color:var(--wall-deep)}
+.lede cite{display:block;margin-top:12px;font-style:normal;font-size:.9375rem;color:var(--ink-2)}
+.lede cite a{font-weight:700}
+.lede p{margin-top:18px;max-width:46ch;color:var(--ink-2)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;font-weight:800;font-size:1.0625rem;text-decoration:none;border:3px solid var(--ink);background:var(--paper);color:var(--ink)}
+.btn.y{background:var(--wall)}
+.btn:hover{background:var(--ink);color:#fff}
 
-.open-card{position:relative;background:var(--paper);border:1.5px solid var(--ink);border-radius:6px;padding:20px 20px 16px;margin-top:30px}
-.open-card::before{content:"";position:absolute;top:6px;right:6px;bottom:6px;left:6px;border:1px dashed var(--rule);border-radius:3px;pointer-events:none}
-.open-card>*{position:relative}
-.status{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.6rem;font-weight:700;line-height:1.2}
-.dot{width:12px;height:12px;border-radius:50%;background:var(--ink-soft);flex:none}
-.is-open .dot{background:#3f6b2a}
-.is-closed .dot{background:var(--terra)}
-.status-sub{color:var(--ink-soft);margin-top:4px;min-height:1.7em}
-.hours{width:100%;border-collapse:collapse;margin-top:14px;font-size:1.0625rem}
-.hours th,.hours td{padding:9px 6px;border-top:1px solid var(--rule);text-align:right;font-weight:400}
-.hours th{font-weight:600}
-.hours td{text-align:left;font-variant-numeric:tabular-nums}
-.hours tr.today th,.hours tr.today td{font-weight:700;color:var(--terra-dark)}
-.hours tr.today th::after{content:" · היום";font-weight:600;font-size:.875rem}
-.open-note{font-size:.8125rem;color:var(--ink-soft);margin-top:10px}
+/* מדף ותוויות */
+.shelf{background:var(--bag);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:34px 0 40px}
+.h2{font-family:var(--serif);font-weight:900;font-size:clamp(1.75rem,6vw,2.6rem);line-height:1.1}
+.h2 + .sub{margin-top:6px;color:var(--ink-2);font-size:.9375rem}
+.shelf-grid{display:grid;gap:22px;margin-top:22px}
+.shelf figure{border:3px solid var(--ink);background:#fff}
+.shelf figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.credit{font-size:.75rem;color:var(--ink-2);padding:6px 10px;border-top:1px solid var(--ink);background:#fff}
+.credit a{text-decoration:underline}
+.labels{display:flex;flex-wrap:wrap;gap:14px 10px;align-content:flex-start;padding-top:6px}
+.labels li{background:#fff;border:2px solid var(--ink);padding:8px 14px 7px;font-weight:800;font-size:1.125rem;line-height:1.3;position:relative}
+.labels li::before{content:"";position:absolute;top:-7px;right:50%;width:34px;height:12px;margin-right:-17px;background:var(--wall);opacity:.85}
+.labels li:nth-child(2n){transform:rotate(-1.2deg)}
+.labels li:nth-child(3n){transform:rotate(.9deg)}
+.labels li.wide{flex-basis:100%;font-weight:500;font-size:1rem;background:var(--paper);transform:none}
+.labels li.wide::before{display:none}
+.note{margin-top:14px;font-size:.875rem;color:var(--ink-2)}
 
-.ornament{display:flex;justify-content:center;padding:44px 0 8px;color:var(--sesame)}
+/* לחם עגול + שעות */
+.round{padding:44px 0}
+.round-grid{display:grid;gap:30px;align-items:center}
+.loaf{position:relative;width:min(74vw,380px);margin:0 auto}
+.loaf .disc{position:relative}
+.loaf img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid var(--ink)}
+.loaf .ring{position:absolute;left:-14px;top:-14px;width:calc(100% + 28px);height:calc(100% + 28px);pointer-events:none}
+.loaf figcaption{text-align:center;font-size:.75rem;color:var(--ink-2);margin-top:22px}
+.loaf figcaption a{text-decoration:underline}
 
-.shelf{padding:28px 0 8px}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
-.sec-head h2{font-size:clamp(2rem,8vw,3.4rem);font-weight:900}
-.sec-head p{color:var(--ink-soft);font-size:.9375rem}
-.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 20px 18px;margin:0 -20px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
-.strip figure{margin:0;flex:0 0 78%;scroll-snap-align:start;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:8px;align-self:flex-start}
-.strip figure:nth-child(even){margin-top:26px}
-.strip img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
-.strip figcaption{font-family:var(--serif);font-size:1.125rem;font-weight:500;padding:10px 4px 4px}
+.ticket{background:#fff;border:3px solid var(--ink);max-width:460px;width:100%;margin:0 auto}
+.ticket header{background:var(--ink);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ticket header b{font-family:var(--serif);font-weight:900;font-size:1.4rem}
+.ticket header span{font-size:.875rem;font-weight:700}
+.ticket ol{padding:6px 18px 4px}
+.ticket li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:2px dotted var(--ink);font-weight:500}
+.ticket li:last-child{border-bottom:0}
+.ticket li b{font-weight:800;font-variant-numeric:tabular-nums;direction:ltr}
+.ticket li.today{background:var(--wall);margin:0 -18px;padding:11px 18px}
+.ticket footer{border-top:3px solid var(--ink);padding:10px 18px;font-size:.8125rem;color:var(--ink-2)}
 
-.menu{margin-top:20px;border-top:2px solid var(--ink)}
-.menu ol{list-style:none;margin:0;padding:0;counter-reset:m}
-.menu li{counter-increment:m;display:flex;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:clamp(1.35rem,5.4vw,2rem);font-weight:500;line-height:1.25}
-.menu li::before{content:counter(m,decimal-leading-zero);font-family:var(--sans);font-size:.875rem;font-weight:700;color:var(--terra);min-width:2ch;flex:none}
-.menu li.plain{font-family:var(--sans);font-size:1.125rem;font-weight:600;color:var(--ink-soft)}
+/* קולות מהתור */
+.queue{background:var(--ink);color:#f3ecdf;padding:40px 0 44px}
+.queue .h2{color:#fff}
+.score{display:flex;align-items:baseline;gap:10px;margin-top:8px}
+.score b{font-family:var(--serif);font-weight:900;font-size:3rem;line-height:1;color:var(--wall)}
+.score span{font-size:.9375rem}
+.score a{color:#fff;font-weight:700}
+.voices{display:grid;gap:16px;margin-top:24px;counter-reset:q}
+.voices li{background:var(--paper);color:var(--ink);padding:18px 18px 14px;border-right:10px solid var(--wall);counter-increment:q}
+.voices blockquote{font-family:var(--serif);font-weight:500;font-size:1.25rem;line-height:1.45}
+.voices footer{margin-top:10px;font-size:.8125rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:10px}
+.voices footer::before{content:"מס׳ " counter(q) " בתור";font-weight:800;color:var(--ink)}
 
-.press{margin:48px 0 0;background:var(--toast);color:#f5ede0;border-radius:6px;padding:28px 22px 18px}
-.press blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.5rem,6vw,2.4rem);font-weight:500;line-height:1.3}
-.press figcaption{margin-top:12px;font-size:.9375rem;color:#ecdcc0}
-.press a{color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:48px;font-weight:700}
+/* איך מגיעים */
+.come{padding:40px 0}
+.come-grid{display:grid;gap:24px}
+.come figure{border:3px solid var(--ink)}
+.come figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.addr{font-family:var(--serif);font-weight:900;font-size:clamp(1.4rem,5.4vw,2.2rem);line-height:1.15;margin-top:10px}
+.facts{margin-top:18px;border-top:3px solid var(--ink)}
+.facts li{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:50px;padding:6px 0;border-bottom:1px solid var(--ink)}
+.facts li span{color:var(--ink-2)}
+.facts li b{font-weight:800;text-align:left}
+.facts a{font-weight:800}
 
-.voices{padding:56px 0 20px}
-.rating{display:flex;align-items:center;gap:16px;margin-top:18px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
-.rating .num{font-family:var(--serif);font-size:4rem;font-weight:900;line-height:1;color:var(--terra)}
-.rating p{font-size:1rem;color:var(--ink-soft);line-height:1.45}
-.rating a{display:inline-flex;align-items:center;min-height:48px;font-weight:700;color:var(--ink)}
-.big-quote{margin:30px 0 0}
-.big-quote blockquote{margin:0}
-.big-quote p{font-family:var(--serif);font-size:clamp(1.65rem,7vw,3rem);font-weight:700;line-height:1.25}
-.q-meta{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;margin-top:8px;font-size:.9375rem;color:var(--ink-soft)}
-.q-meta b{color:var(--ink);font-weight:700}
-.q-meta a{display:inline-flex;align-items:center;min-height:48px;color:var(--terra-dark);font-weight:700}
-.quotes{list-style:none;margin:34px 0 0;padding:0}
-.quotes li{padding:20px 0 6px;border-top:1px solid var(--rule)}
-.quotes figure{margin:0}
-.quotes blockquote{margin:0;font-size:1.1875rem;line-height:1.6}
+/* תחתית */
+.foot{background:var(--wall);border-top:3px solid var(--ink);padding:26px 0 30px;font-size:.875rem}
+.foot .demo-line{font-weight:800;font-size:.9375rem}
+.foot p{margin-top:8px}
+.foot a{text-decoration:underline}
 
-.visit{padding:40px 0 64px}
-.visit-grid{display:grid;gap:26px;margin-top:22px}
-.visit figure{margin:0}
-.visit figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
-.visit figcaption{font-size:.8125rem;color:var(--ink-soft);margin-top:8px}
-.addr{font-family:var(--serif);font-size:clamp(1.7rem,7vw,2.6rem);font-weight:700;line-height:1.2}
-.facts{list-style:none;margin:18px 0 0;padding:0}
-.facts li{display:flex;align-items:center;gap:14px;padding:6px 0;min-height:52px;border-top:1px solid var(--rule)}
-.facts li span:first-child{min-width:4.5em;color:var(--ink-soft);font-size:.9375rem}
-.facts a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--sesame);display:inline-flex;align-items:center;min-height:44px}
-.visit-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
-.visit-actions .btn{width:100%}
+/* פס פעולה במובייל */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ink);background:var(--paper);padding-bottom:env(safe-area-inset-bottom)}
+.dock a{min-height:62px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:1.0625rem;text-decoration:none}
+.dock a:first-child{background:var(--wall);border-left:3px solid var(--ink)}
 
-footer{border-top:2px solid var(--ink);padding:28px 0 100px;padding-bottom:calc(100px + env(safe-area-inset-bottom));font-size:.875rem;color:var(--ink-soft);line-height:1.6}
-footer .fname{font-family:var(--serif);font-size:1.35rem;font-weight:700;color:var(--ink)}
-footer p+p{margin-top:8px}
-footer a{display:inline-block;padding:6px 0}
-
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px;padding-bottom:calc(8px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--rule)}
-.callbar .btn{width:100%;padding:0 10px}
-
-@media (min-width:600px){
-  .wrap{padding:0 32px}
-  .photo-stack{margin:4px -32px 0}
-  .strip{margin:0 -32px;padding:22px 32px 18px}
-  .strip figure{flex-basis:42%}
-  .plate .btn .long{display:inline}
-  .visit-actions{grid-template-columns:repeat(3,1fr)}
+@media (min-width:760px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .facade .wrap{padding-top:34px;padding-bottom:34px}
+  .sign{padding:22px 28px 18px;gap:22px}
+  .sign .stamp{width:96px;height:96px}
+  .tandoor img{aspect-ratio:21/8}
+  .lede .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end}
+  .lede p{margin-top:0}
+  .shelf-grid{grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
+  .round-grid{grid-template-columns:1fr 1fr}
+  .voices{grid-template-columns:1fr 1fr}
+  .come-grid{grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 }
-@media (min-width:960px){
-  body{font-size:1.125rem}
-  .callbar{display:none}
-  footer{padding-bottom:40px}
-  .opener{padding-top:48px}
-  .opener-grid{grid-template-columns:5fr 7fr;grid-template-areas:"text photo" "card photo";column-gap:56px;row-gap:0;align-items:start}
-  .opener-text{grid-area:text}
-  .photo-stack{grid-area:photo;margin:0}
-  .open-card{grid-area:card;margin-top:34px}
-  .photo-oven{aspect-ratio:auto;height:640px;border-radius:6px}
-  .photo-round{width:240px;max-width:none;left:auto;right:-64px;bottom:-40px;border-width:8px}
-  .photo-cap{padding:12px 4px 0 0;max-width:none;text-align:left}
-  .ornament{padding-top:80px}
-  .hint{display:none}
-  .strip{margin:0;padding:26px 0 34px;overflow:visible}
-  .strip figure{flex:1 1 0;min-width:0}
-  .strip img{aspect-ratio:3/4}
-  .shelf-lower{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:start;margin-top:10px}
-  .menu{margin-top:0}
-  .press{margin-top:0;padding:36px 32px 22px}
-  .voices-grid{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start}
-  .quotes{margin-top:30px}
-  .quotes li:first-child{border-top:2px solid var(--ink)}
-  .visit-grid{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media print{
+  body{padding-bottom:0}
+  .dock{display:none}
 }
 @media (prefers-reduced-motion:no-preference){
-  .btn{transition:background-color .15s,color .15s,border-color .15s}
+  .btn,.dock a{transition:background .15s,color .15s}
 }
 </style>
 </head>
 <body>
 
-<div class="demo-bar" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
+<div class="demo" role="note">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</div>
 
-<header class="plate">
+<header class="facade">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="לחם בוכרי מישאלי, לראש העמוד">
-      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="#9c4a26" stroke-width="1.6"><circle cx="21" cy="21" r="19"/><circle cx="21" cy="21" r="9"/><g fill="#9c4a26" stroke="none"><circle cx="21" cy="21" r="1.4"/><circle cx="17.5" cy="19" r="1"/><circle cx="24.5" cy="19" r="1"/><circle cx="17.5" cy="23" r="1"/><circle cx="24.5" cy="23" r="1"/><circle cx="21" cy="16.6" r="1"/><circle cx="21" cy="25.4" r="1"/></g></svg>
-      <span><b>לחם בוכרי מישאלי</b><small>מאפייה בוכרית · רמלה</small></span>
-    </a>
-    <a class="btn btn-solid" href="tel:+97289244568"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>חיוג<span class="long"> 08-924-4568</span></span></a>
+    <div class="sign">
+      <svg class="stamp" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="47" fill="none" stroke="#1d1813" stroke-width="4"/>
+        <g fill="#1d1813" id="dots"></g>
+        <circle cx="50" cy="50" r="5" fill="#1d1813"/>
+      </svg>
+      <div>
+        <small>מאפייה בוכרית · רמלה</small>
+        <h1>לחם בוכרי מישאלי</h1>
+      </div>
+    </div>
+    <div class="street">
+      <span>שדרות דוד רזיאל <span class="num">18</span></span>
+      <span class="now" id="now"><i></i><span id="now-txt">א׳–ה׳ 6:30–20:00 · ו׳ 5:30–16:00</span></span>
+    </div>
   </div>
 </header>
 
-<main id="top">
-  <section class="opener" aria-labelledby="h-main">
-    <div class="wrap opener-grid">
-      <div class="opener-text">
-        <p class="kicker">מאפייה בוכרית · רמלה</p>
-        <h1 id="h-main">לחם בוכרי <span class="line2">מישאלי</span></h1>
-        <p class="lede">מאפייה בוכרית קטנה ברמלה: לחם בוכרי ומאפים חמים מהתנור.</p>
-        <div class="opener-actions">
-          <a class="btn btn-solid" href="tel:+97289244568">להזמנה בטלפון</a>
-          <a class="btn" href="#visit">איך מגיעים</a>
+<main>
+  <figure class="tandoor">
+    <img src="img/oven.jpg" srcset="img/oven-800.jpg 800w, img/oven.jpg 1400w" sizes="100vw" width="1400" height="788" fetchpriority="high" alt="עשרות לחמים בוכריים עגולים מודבקים לדופן התנור">
+    <figcaption>צילום: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a></figcaption>
+  </figure>
+
+  <section class="lede" aria-label="על המאפייה">
+    <div class="wrap">
+      <div>
+        <blockquote>כוך קטן שמכין מאפים בוכרים רותחים</blockquote>
+        <cite>וואלה אוכל, 7.8.2018 · <a href="https://food.walla.co.il/item/3178627" target="_blank" rel="noopener">לכתבה</a></cite>
+      </div>
+      <div>
+        <p>לחם בוכרי, פיתה בוכארית, סמסה ומאפי בשר וכבש מהתנור. אפשר לבוא לקחת או להזמין משלוח.</p>
+        <div class="cta">
+          <a class="btn y" href="tel:+97289244568">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+            08-924-4568
+          </a>
+          <a class="btn" href="#come">איך מגיעים</a>
         </div>
       </div>
-
-      <div class="photo-stack">
-        <img class="photo-oven" src="img/oven.jpg" alt="לחמים בוכריים בתנור" width="1400" height="788" fetchpriority="high">
-        <img class="photo-round" src="img/bread.jpg" alt="לחם בוכרי" width="1400" height="1382">
-        <p class="photo-cap">תמונות: מתוך עמוד העסק בגוגל מפות</p>
-      </div>
-
-      <aside class="open-card" id="hours" aria-labelledby="h-hours">
-        <h2 id="h-hours" class="sr">שעות פתיחה</h2>
-        <p class="status"><span class="dot" aria-hidden="true"></span><span id="status-text">שעות פתיחה</span></p>
-        <p class="status-sub" id="status-sub" aria-live="polite"></p>
-        <table class="hours">
-          <caption class="sr">שעות פתיחה</caption>
-          <tbody>
-            <tr data-days="0,1,2,3,4"><th scope="row">א׳–ה׳</th><td><bdi dir="ltr">6:30–20:00</bdi></td></tr>
-            <tr data-days="5"><th scope="row">ו׳</th><td><bdi dir="ltr">5:30–16:00</bdi></td></tr>
-            <tr data-days="6"><th scope="row">שבת</th><td>סגור</td></tr>
-          </tbody>
-        </table>
-        <p class="open-note">לפי עמוד העסק בגוגל מפות. כדאי לוודא בטלפון לפני ההגעה.</p>
-      </aside>
     </div>
   </section>
 
-  <div class="ornament" aria-hidden="true">
-    <svg width="220" height="22" viewBox="0 0 220 22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 11h80M140 11h80"/><circle cx="110" cy="11" r="9"/><circle cx="110" cy="11" r="3.5"/><circle cx="92" cy="11" r="2" fill="currentColor"/><circle cx="128" cy="11" r="2" fill="currentColor"/></svg>
-  </div>
-
-  <section class="shelf" aria-labelledby="h-shelf">
+  <section class="shelf" aria-labelledby="shelf-h">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 id="h-shelf">על המדף</h2>
-        <p class="hint">לגלול הצידה לתמונות</p>
-      </div>
+      <h2 class="h2" id="shelf-h">מה יש בוויטרינה</h2>
+      <p class="sub">מה שמוזכר בעמוד העסק ובביקורות</p>
       <div class="shelf-grid">
-        <div class="strip" tabindex="0" role="region" aria-label="תמונות מהמאפייה">
-          <figure><img src="img/display.jpg" alt="מאפים בוכריים בויטרינה" width="1400" height="1050" loading="lazy"><figcaption>מאפים בוכריים בויטרינה</figcaption></figure>
-          <figure><img src="img/bread.jpg" alt="לחם בוכרי" width="1400" height="1382" loading="lazy" style="object-position:50% 40%"><figcaption>לחם בוכרי</figcaption></figure>
-          <figure><img src="img/pastry.jpg" alt="מאפה חם" width="1400" height="788" loading="lazy" style="object-position:55% 50%"><figcaption>מאפה חם</figcaption></figure>
-          <figure><img src="img/storefront.jpg" alt="חזית המאפייה בשדרות דוד רזיאל 18" width="1400" height="1050" loading="lazy" style="object-position:30% 50%"><figcaption>החזית בשדרות דוד רזיאל</figcaption></figure>
-        </div>
-
-        <div class="shelf-lower">
-          <div class="menu">
-            <ol>
-              <li>לחם בוכרי</li>
-              <li>פיתה בוכארית</li>
-              <li>מאפי בשר וכבש</li>
-              <li>סמסה</li>
-              <li>מאפי ירקות / תפוח אדמה / חומוס</li>
-              <li class="plain">איסוף עצמי ומשלוחים</li>
-            </ol>
-          </div>
-          <figure class="press">
-            <blockquote>״כוך קטן שמכין מאפים בוכרים רותחים״</blockquote>
-            <figcaption>וואלה אוכל, 7.8.2018 · <a href="https://food.walla.co.il/item/3178627" target="_blank" rel="noopener">לכתבה</a></figcaption>
-          </figure>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="voices" aria-labelledby="h-voices">
-    <div class="wrap">
-      <div class="sec-head"><h2 id="h-voices">מה כותבים בגוגל</h2></div>
-      <div class="rating">
-        <span class="num">4.7</span>
-        <p>דירוג ממוצע מתוך 139 ביקורות<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">לכל הביקורות בגוגל מפות</a></p>
-      </div>
-      <div class="voices-grid">
-        <figure class="big-quote">
-          <blockquote><p>״אין מילים כמה טעים ואותנטי. מחירים נגישים, מגוון גדול. הכבש וואי וואי חייב לקחת כל פעם. פנינה של מקום.״</p></blockquote>
-          <figcaption class="q-meta"><b><bdi>More O.</bdi></b><span>Google Maps · לפני 3 חודשים</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">למקור</a></figcaption>
-        </figure>
-        <ul class="quotes">
-          <li><figure><blockquote><p>״מאפה הבשר כבש עשוי מצוין ומאוד טעים , אכלנו ממתק אגוזים שהיה גם טוב״</p></blockquote><figcaption class="q-meta"><b><bdi>ovedjr</bdi></b><span>Google Maps · לפני חודש</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">למקור</a></figcaption></figure></li>
-          <li><figure><blockquote><p>״כיף לקנות לחם בוכרי חם וטרי. וגם לאחר ההקפאה הלחם טעים מאוד כשמחממים אותו בטוסטר״</p></blockquote><figcaption class="q-meta"><b>שלום נ.</b><span>Google Maps · לפני שנה</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">למקור</a></figcaption></figure></li>
-          <li><figure><blockquote><p>״קניתי ב8 בבוקר מאפה בורקס בשרי, חם, טרי וטעים. חנייה נוחה״</p></blockquote><figcaption class="q-meta"><b><bdi>Carmel E.</bdi></b><span>Google Maps · לפני 3 שנים</span><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">למקור</a></figcaption></figure></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="visit" id="visit" aria-labelledby="h-visit">
-    <div class="wrap">
-      <div class="sec-head"><h2 id="h-visit">איך מגיעים</h2></div>
-      <div class="visit-grid">
         <figure>
-          <img src="img/storefront.jpg" alt="חזית המאפייה בשדרות דוד רזיאל 18" width="1400" height="1050" loading="lazy">
-          <figcaption>צילום: מתוך עמוד העסק בגוגל מפות</figcaption>
+          <img src="img/display.jpg" srcset="img/display-800.jpg 800w, img/display.jpg 1400w" sizes="(min-width:760px) 560px, calc(100vw - 40px)" width="1400" height="1050" loading="lazy" decoding="async" alt="ויטרינה עם מגשי סמסה, ועליה תוויות סמסה כבש וסמסה בקר">
+          <figcaption class="credit">צילום: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a></figcaption>
         </figure>
         <div>
-          <p class="addr">שדרות דוד רזיאל 18, רמלה</p>
-          <ul class="facts">
-            <li><span>טלפון</span><a href="tel:+97289244568" dir="ltr">08-924-4568</a></li>
-            <li><span>שעות</span><span>א׳–ה׳ <bdi dir="ltr">6:30–20:00</bdi><br>ו׳ <bdi dir="ltr">5:30–16:00</bdi><br>שבת סגור</span></li>
-            <li><span>הזמנה</span><span>איסוף עצמי ומשלוחים</span></li>
+          <ul class="labels" role="list">
+            <li>לחם בוכרי</li>
+            <li>פיתה בוכארית</li>
+            <li>סמסה</li>
+            <li>מאפי כבש</li>
+            <li>מאפי בשר</li>
+            <li>מאפי ירקות</li>
+            <li>מאפה תפוח אדמה</li>
+            <li>מאפה חומוס</li>
+            <li class="wide">איסוף עצמי ומשלוחים</li>
           </ul>
-          <div class="visit-actions">
-            <a class="btn btn-solid" href="tel:+97289244568">חיוג למאפייה</a>
-            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">גוגל מפות</a>
-            <a class="btn" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%93%D7%95%D7%93%20%D7%A8%D7%96%D7%99%D7%90%D7%9C%2018%2C%20%D7%A8%D7%9E%D7%9C%D7%94&amp;navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a>
-          </div>
+          <p class="note">המבחר משתנה במהלך היום. כדאי להתקשר לפני שבאים במיוחד.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="round" aria-labelledby="hours-h">
+    <div class="wrap round-grid">
+      <figure class="loaf">
+        <div class="disc">
+          <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><g fill="#1d1813" id="ring"></g></svg>
+          <img src="img/bread-800.jpg" srcset="img/bread-800.jpg 760w, img/bread.jpg 1400w" sizes="(min-width:520px) 380px, 74vw" width="1400" height="1382" loading="lazy" decoding="async" alt="כיכר לחם בוכרי עגולה עם שומשום וקצח">
+        </div>
+        <figcaption>צילום: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a></figcaption>
+      </figure>
+      <div class="ticket">
+        <header><b id="hours-h" role="heading" aria-level="2">מתי פתוח</b><span id="ticket-now"></span></header>
+        <ol role="list">
+          <li data-days="0,1,2,3,4"><span>ראשון–חמישי</span><b>6:30–20:00</b></li>
+          <li data-days="5"><span>שישי</span><b>5:30–16:00</b></li>
+          <li data-days="6"><span>שבת</span><b>סגור</b></li>
+        </ol>
+        <footer>לפי עמוד העסק בגוגל מפות. בחגים השעות עשויות להשתנות.</footer>
+      </div>
+    </div>
+  </section>
+
+  <section class="queue" aria-labelledby="q-h">
+    <div class="wrap">
+      <h2 class="h2" id="q-h">מה אומרים בתור</h2>
+      <div class="score"><b>4.7</b><span>מתוך 5, לפי 139 ביקורות ב<a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">גוגל מפות</a></span></div>
+      <ol class="voices" role="list">
+        <li><blockquote>אין מילים כמה טעים ואותנטי. מחירים נגישים, מגוון גדול. הכבש וואי וואי חייב לקחת כל פעם. פנינה של מקום.</blockquote><footer><span><bdi>More O.</bdi> · גוגל מפות</span></footer></li>
+        <li><blockquote>כיף לקנות לחם בוכרי חם וטרי. וגם לאחר ההקפאה הלחם טעים מאוד כשמחממים אותו בטוסטר</blockquote><footer><span>שלום נ. · גוגל מפות</span></footer></li>
+        <li><blockquote>מאפה הבשר כבש עשוי מצוין ומאוד טעים , אכלנו ממתק אגוזים שהיה גם טוב</blockquote><footer><span><bdi>o.</bdi> · גוגל מפות</span></footer></li>
+        <li><blockquote>קניתי ב8 בבוקר מאפה בורקס בשרי, חם, טרי וטעים. חנייה נוחה</blockquote><footer><span><bdi>Carmel E.</bdi> · גוגל מפות</span></footer></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="come" id="come" aria-labelledby="come-h">
+    <div class="wrap come-grid">
+      <figure>
+        <img src="img/storefront.jpg" srcset="img/storefront-800.jpg 800w, img/storefront.jpg 1400w" sizes="(min-width:760px) 530px, calc(100vw - 40px)" width="1400" height="1050" loading="lazy" decoding="async" alt="חזית המאפייה: מבנה צהוב עם שלט לבן, בשדרות דוד רזיאל 18">
+        <figcaption class="credit">צילום: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a></figcaption>
+      </figure>
+      <div>
+        <h2 class="h2" id="come-h">מחפשים את הבניין הצהוב</h2>
+        <p class="addr">שדרות דוד רזיאל 18, רמלה</p>
+        <ul class="facts" role="list">
+          <li><span>טלפון</span><b><a href="tel:+97289244568">08-924-4568</a></b></li>
+          <li><span>ניווט</span><b><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">גוגל מפות</a> · <a href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%93%D7%95%D7%93%20%D7%A8%D7%96%D7%99%D7%90%D7%9C%2018%20%D7%A8%D7%9E%D7%9C%D7%94&amp;navigate=yes" target="_blank" rel="noopener">Waze</a></b></li>
+          <li><span>הזמנה</span><b>איסוף עצמי או משלוח</b></li>
+        </ul>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <p class="fname">לחם בוכרי מישאלי</p>
-    <p>מאפייה בוכרית · שדרות דוד רזיאל 18, רמלה · <a href="tel:+97289244568" dir="ltr">08-924-4568</a></p>
-    <p>תמונות: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">מתוך עמוד העסק בגוגל מפות</a> · ציטוטים מתוך ביקורות גולשים בגוגל מפות</p>
-    <p>סקיצה לא רשמית, שנבנתה על בסיס מידע ציבורי שנאסף ב-18.12.2026. אינה מטעם העסק.</p>
+    <p class="demo-line">סקיצה ראשונית לצורך המחשה בלבד · ללא דומיין פעיל · האתר אינו אוסף נתונים</p>
+    <p>זהו דמו שנבנה כהצעה לבעלי העסק, ואינו אתר רשמי של העסק. הפרטים נלקחו ממקורות ציבוריים ונבדקו ב־19.12.2026: <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">עמוד העסק בגוגל מפות</a> ו<a href="https://food.walla.co.il/item/3178627" target="_blank" rel="noopener">כתבה בוואלה אוכל</a>.</p>
+    <p>התמונות פורסמו בעמוד העסק בגוגל מפות. הציטוטים הועתקו מילה במילה מביקורות בגוגל.</p>
   </div>
 </footer>
 
-<nav class="callbar" aria-label="פעולות מהירות">
-  <a class="btn btn-solid" href="tel:+97289244568">חיוג</a>
-  <a class="btn" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%93%D7%95%D7%93%20%D7%A8%D7%96%D7%99%D7%90%D7%9C%2018%2C%20%D7%A8%D7%9E%D7%9C%D7%94&amp;navigate=yes" target="_blank" rel="noopener">ניווט</a>
+<nav class="dock" aria-label="פעולות מהירות">
+  <a href="tel:+97289244568">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+    חיוג
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%9C%D7%97%D7%9D+%D7%91%D7%95%D7%9B%D7%A8%D7%99+%D7%9E%D7%99%D7%A9%D7%90%D7%9C%D7%99&amp;query_place_id=ChIJ5X5q1P_JAhURTxl3keZbvn8" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+    ניווט
+  </a>
 </nav>
 
 <script>
 (function(){
-  var sched={0:[390,1200],1:[390,1200],2:[390,1200],3:[390,1200],4:[390,1200],5:[330,960],6:null};
+  function dots(g,cx,rings){
+    var ns="http://www.w3.org/2000/svg";
+    rings.forEach(function(r){
+      for(var i=0;i<r[1];i++){
+        var a=i/r[1]*Math.PI*2,c=document.createElementNS(ns,"circle");
+        c.setAttribute("cx",(cx+Math.cos(a)*r[0]).toFixed(2));
+        c.setAttribute("cy",(cx+Math.sin(a)*r[0]).toFixed(2));
+        c.setAttribute("r",r[2]);g.appendChild(c);
+      }
+    });
+  }
+  dots(document.getElementById("dots"),50,[[16,10,2.6],[28,18,2.6],[39,26,2.4]]);
+  dots(document.getElementById("ring"),100,[[96,72,1.6]]);
+
+  var H={0:[6.5,20],1:[6.5,20],2:[6.5,20],3:[6.5,20],4:[6.5,20],5:[5.5,16],6:null};
   var names=["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"];
-  var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
-  function fmt(m){var h=Math.floor(m/60),mm=m%60;return h+":"+(mm<10?"0":"")+mm;}
   try{
-    var parts=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Jerusalem",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());
-    var o={};parts.forEach(function(p){o[p.type]=p.value;});
-    var day=map[o.weekday],now=(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10);
-    if(day===undefined||isNaN(now))return;
-    var rows=document.querySelectorAll(".hours tr");
-    for(var i=0;i<rows.length;i++){if((","+rows[i].getAttribute("data-days")+",").indexOf(","+day+",")>-1)rows[i].className="today";}
-    var t=sched[day],card=document.getElementById("hours"),txt=document.getElementById("status-text"),sub=document.getElementById("status-sub");
-    if(t&&now>=t[0]&&now<t[1]){
-      card.className+=" is-open";txt.textContent="פתוח עכשיו";sub.textContent="נסגר היום ב-"+fmt(t[1]);
-    }else{
-      card.className+=" is-closed";txt.textContent="סגור עכשיו";
-      if(t&&now<t[0]){sub.textContent="נפתח היום ב-"+fmt(t[0]);}
-      else{for(var k=1;k<=7;k++){var d=(day+k)%7;if(sched[d]){sub.textContent=(k===1?"נפתח מחר":"נפתח ביום "+names[d])+" ב-"+fmt(sched[d][0]);break;}}}
+    var p=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Jerusalem",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+    var o={};p.forEach(function(x){o[x.type]=x.value});
+    var d=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday);
+    if(d<0)return;
+    var t=(parseInt(o.hour,10)%24)+parseInt(o.minute,10)/60;
+    var h=H[d],open=!!(h&&t>=h[0]&&t<h[1]);
+    var fmt=function(x){var m=Math.round((x%1)*60);return Math.floor(x)+":"+(m<10?"0":"")+m};
+    var msg;
+    if(open){msg="פתוח עכשיו · עד "+fmt(h[1])}
+    else if(h&&t<h[0]){msg="סגור · נפתח היום ב־"+fmt(h[0])}
+    else{var n=(d+1)%7;while(!H[n])n=(n+1)%7;msg="סגור · נפתח ביום "+names[n]+" ב־"+fmt(H[n][0])}
+    var el=document.getElementById("now");
+    if(open)el.className+=" open";
+    document.getElementById("now-txt").textContent=msg;
+    document.getElementById("ticket-now").textContent=open?"פתוח עכשיו":"סגור עכשיו";
+    var lis=document.querySelectorAll(".ticket li");
+    for(var i=0;i<lis.length;i++){
+      if(lis[i].getAttribute("data-days").split(",").indexOf(String(d))>-1)lis[i].className="today";
     }
   }catch(e){}
 })();
